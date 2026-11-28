@@ -82,6 +82,7 @@ window.ADJECTIVES = [
 {"k": "元気な", "r": "げんきな", "t": "na", "es": "Saludable / enérgico", "ej": "祖母(そぼ)はとても元気(げんき)です — Mi abuela está muy bien de salud"},
 {"k": "濃い", "r": "こい", "t": "i", "es": "Denso, grueso, fuerte (sabor, olor ...)", "ej": "このコーヒーは濃(こ)いです — Este café es fuerte"},
 {"k": "高級な", "r": "こうきゅうな", "t": "na", "es": "De lujo, de alta categoría", "ej": "誕生日(たんじょうび)に高級(こうきゅう)なレストランへ行(い)きました — Por mi cumpleaños fui a un restaurante de lujo"},
+{"k": "幸福な", "r": "こうふくな", "t": "na", "es": "Feliz, dichoso", "ej": "家族(かぞく)と幸福(こうふく)な毎日(まいにち)を送(おく)っています — Llevo una vida feliz con mi familia"},
 {"k": "国際的な", "r": "こくさいてきな", "t": "na", "es": "Internacional", "ej": "東京(とうきょう)は国際的(こくさいてき)な都市(とし)です — Tokio es una ciudad internacional"},
 {"k": "個人的な", "r": "こじんてきな", "t": "na", "es": "Personal", "ej": "個人的(こじんてき)には、この案(あん)に賛成(さんせい)です — Personalmente, estoy a favor de esta propuesta"},
 {"k": "子どもっぽい", "r": "こどもっぽい", "t": "i", "es": "Infantil, aniñado", "ej": "彼(かれ)は考(かんが)え方(かた)が少(すこ)し子(こ)どもっぽいです — Su forma de pensar es un poco infantil"},
