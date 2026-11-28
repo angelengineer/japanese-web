@@ -58,6 +58,7 @@ window.VERBS = [
 {"k": "動く", "r": "うごく", "g": "1", "t": "intr", "es": "funcionar, moverse", "ej": "この機械(きかい)は動(うご)きます — Esta máquina funciona"},
 {"k": "嘘をつく", "r": "うそをつく", "g": "1", "t": "tr", "es": "Mentir", "ej": "弟(おとうと)は嘘(うそ)をつきます — Mi hermano menor dice mentiras"},
 {"k": "歌う", "r": "うたう", "g": "1", "t": "tr", "es": "Cantar", "ej": "カラオケで歌(うた)を歌(うた)います — Canto en el karaoke"},
+{"k": "うっかりする", "r": "うっかりする", "g": "3", "t": "intr", "es": "Despistarse, distraerse", "ej": "うっかりして、駅(えき)を乗(の)り過(す)ごしてしまいました — Me despisté y me pasé de estación"},
 {"k": "移す", "r": "うつす", "g": "1", "t": "tr", "es": "Contagiar, transferir, cambiar", "ej": "風邪(かぜ)を友達(ともだち)に移(うつ)します — Le contagio el resfriado a mi amigo"},
 {"k": "写す", "r": "うつす", "g": "1", "t": "tr", "es": "Copiar / duplicar", "ej": "ノートを写(うつ)します — Copio los apuntes"},
 {"k": "写る", "r": "うつる", "g": "1", "t": "intr", "es": "Ser fotografiado", "ej": "写真(しゃしん)によく写(うつ)ります — Salgo bien en las fotos"},
