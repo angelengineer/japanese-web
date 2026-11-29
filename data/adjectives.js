@@ -124,6 +124,7 @@ window.ADJECTIVES = [
 {"k": "涼しい", "r": "すずしい", "t": "i", "es": "Fresco (clima agradable)", "ej": "秋(あき)の朝(あさ)は涼(すず)しいです — Las mañanas de otoño son frescas"},
 {"k": "酸っぱい", "r": "すっぱい", "t": "i", "es": "Agrio", "ej": "このレモンは酸(す)っぱいです — Este limón está ácido"},
 {"k": "素敵な", "r": "すてきな", "t": "na", "es": "Maravilloso / encantador", "ej": "素敵(すてき)なドレスですね — Qué vestido tan bonito"},
+{"k": "素直な", "r": "すなおな", "t": "na", "es": "Sincero, franco; dócil, obediente", "ej": "あの子(こ)は素直(すなお)な性格(せいかく)です — Ese niño tiene un carácter franco"},
 {"k": "素晴らしい", "r": "すばらしい", "t": "i", "es": "genial, maravilloso, excelente", "ej": "この景色(けしき)は素晴(すば)らしいです — Este paisaje es maravilloso"},
 {"k": "鋭い", "r": "するどい", "t": "i", "es": "Puntiagudo, afilado", "ej": "このナイフは鋭(するど)いです — Este cuchillo está afilado"},
 {"k": "図々しい", "r": "ずうずうしい", "t": "i", "es": "Descarado, caradura", "ej": "人(ひと)の物(もの)を勝手(かって)に使(つか)うなんて、図々(ずうずう)しいですね — Usar las cosas de otros sin permiso es de caradura"},
