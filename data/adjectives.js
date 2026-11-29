@@ -19,6 +19,7 @@ window.ADJECTIVES = [
 {"k": "安全な", "r": "あんぜんな", "t": "na", "es": "seguro", "ej": "日本(にほん)は安全(あんぜん)な国(くに)です — Japón es un país seguro"},
 {"k": "良い", "r": "いい", "t": "i", "es": "Bueno", "ej": "この本(ほん)はとても良(よ)いです — Este libro es muy bueno"},
 {"k": "いい加減な", "r": "いいかげんな", "t": "na", "es": "Descuidado, poco serio", "ej": "彼(かれ)はいつもいい加減(かげん)な返事(へんじ)をします — Siempre contesta de cualquier manera"},
+{"k": "意外な", "r": "いがいな", "t": "na", "es": "Inesperado, sorprendente (意外と: sorprendentemente)", "ej": "試験(しけん)の結果(けっか)は意外(いがい)でした — El resultado del examen fue inesperado"},
 {"k": "忙しい", "r": "いそがしい", "t": "i", "es": "Ocupado", "ej": "今週(こんしゅう)は仕事(しごと)で忙(いそが)しいです — Esta semana estoy ocupado con el trabajo"},
 {"k": "痛い", "r": "いたい", "t": "i", "es": "Doloroso", "ej": "頭(あたま)が痛(いた)いです — Me duele la cabeza"},
 {"k": "一般的な", "r": "いっぱんてきな", "t": "na", "es": "General, común", "ej": "日本(にほん)では、家(いえ)の中(なか)で靴(くつ)を脱(ぬ)ぐのが一般的(いっぱんてき)です — En Japón lo normal es quitarse los zapatos en casa"},
