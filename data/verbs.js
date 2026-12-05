@@ -357,6 +357,7 @@ window.VERBS = [
 {"k": "積もる", "r": "つもる", "g": "1", "t": "intr", "es": "Acumularse", "ej": "雪(ゆき)が積(つ)もります — La nieve se acumula"},
 {"k": "釣る", "r": "つる", "g": "1", "t": "tr", "es": "Pescar", "ej": "川(かわ)で魚(さかな)を釣(つ)ります — Pesco en el río"},
 {"k": "連れて行く", "r": "つれていく", "g": "1", "t": "tr", "es": "Llevar a alguien a un lugar", "ej": "子供(こども)を動物園(どうぶつえん)に連(つ)れて行(い)きます — Llevo al niño al zoo"},
+{"k": "連れる", "r": "つれる", "g": "2", "t": "tr", "es": "Llevar a alguien consigo", "ej": "日曜日(にちようび)に子(こ)どもを動物園(どうぶつえん)に連(つ)れて行(い)きました — El domingo llevé a los niños al zoo"},
 {"k": "提出する", "r": "ていしゅつする", "g": "3", "t": "tr", "es": "Presentar / entregar (documentos, tareas o reportes)", "ej": "レポートを提出(ていしゅつ)します — Entrego el informe"},
 {"k": "手伝う", "r": "てつだう", "g": "1", "t": "tr", "es": "Ayudar", "ej": "母(はは)の料理(りょうり)を手伝(てつだ)います — Ayudo a mi madre a cocinar"},
 {"k": "手に入れる", "r": "てにいれる", "g": "2", "t": "tr", "es": "Conseguir, hacerse con", "ej": "やっと欲(ほ)しかったカメラを手(て)に入(い)れました — Por fin conseguí la cámara que quería"},
