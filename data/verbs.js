@@ -310,6 +310,7 @@ window.VERBS = [
 {"k": "倒す", "r": "たおす", "g": "1", "t": "tr", "es": "tumbar, derribar", "ej": "木(き)を倒(たお)します — Derribo el árbol"},
 {"k": "倒れる", "r": "たおれる", "g": "2", "t": "intr", "es": "Colapsar / desplomarse", "ej": "強(つよ)い風(かぜ)で木(き)が倒(たお)れます — El árbol se cae por el viento fuerte"},
 {"k": "確かめる", "r": "たしかめる", "g": "2", "t": "tr", "es": "Comprobar, verificar", "ej": "時間(じかん)を確(たし)かめます — Compruebo la hora"},
+{"k": "助かる", "r": "たすかる", "g": "1", "t": "intr", "es": "Ser de gran ayuda; salvarse", "ej": "手伝(てつだ)ってくれて本当(ほんとう)に助(たす)かりました — Me ayudaste muchísimo, gracias"},
 {"k": "助ける", "r": "たすける", "g": "2", "t": "tr", "es": "Ayudar / salvar / rescatar", "ej": "溺(おぼ)れている人(ひと)を助(たす)けます — Salvo a una persona que se ahoga"},
 {"k": "訪ねる", "r": "たずねる", "g": "2", "t": "tr", "es": "Visitar lugar/persona", "ej": "祖母(そぼ)を訪(たず)ねます — Visito a mi abuela"},
 {"k": "叩く", "r": "たたく", "g": "1", "t": "tr", "es": "golpear", "ej": "ドアを叩(たた)きます — Golpeo la puerta"},
