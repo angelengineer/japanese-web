@@ -218,6 +218,7 @@ window.ADJECTIVES = [
 {"k": "有名な", "r": "ゆうめいな", "t": "na", "es": "Famoso", "ej": "京都(きょうと)は有名(ゆうめい)な町(まち)です — Kioto es una ciudad famosa"},
 {"k": "幼稚な", "r": "ようちな", "t": "na", "es": "Infantil, inmaduro (crítica)", "ej": "そんな幼稚(ようち)なことを言(い)わないでください — No diga cosas tan infantiles"},
 {"k": "余計な", "r": "よけいな", "t": "na", "es": "Innecesario, que sobra (y molesta)", "ej": "余計(よけい)なことを言(い)わないでください — No digas cosas innecesarias"},
+{"k": "余分な", "r": "よぶんな", "t": "na", "es": "De sobra, de más", "ej": "念(ねん)のため、余分(よぶん)にコピーしておきました — Por si acaso, hice copias de más"},
 {"k": "宜しい", "r": "よろしい", "t": "i", "es": "Está bien, correcto [cortés]", "ej": "こちらで宜(よろ)しいですか — ¿Le parece bien así?"},
 {"k": "弱い", "r": "よわい", "t": "i", "es": "Débil", "ej": "このチームは弱(よわ)いです — Este equipo es débil"},
 {"k": "楽な", "r": "らくな", "t": "na", "es": "Cómodo / fácil", "ej": "この椅子(いす)は楽(らく)です — Esta silla es cómoda"},

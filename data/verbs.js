@@ -459,6 +459,7 @@ window.VERBS = [
 {"k": "爆発する", "r": "ばくはつする", "g": "3", "t": "intr", "es": "Explotar", "ej": "ガスが爆発(ばくはつ)します — El gas explota"},
 {"k": "冷える", "r": "ひえる", "g": "2", "t": "intr", "es": "enfriarse, estar fresco", "ej": "夜(よる)は体(からだ)が冷(ひ)えます — Por la noche el cuerpo se enfría"},
 {"k": "光る", "r": "ひかる", "g": "1", "t": "intr", "es": "brillar", "ej": "星(ほし)が光(ひか)ります — Las estrellas brillan"},
+{"k": "引く", "r": "ひく", "g": "1", "t": "tr", "es": "Coger (un resfriado); tirar de; consultar (diccionario)", "ej": "寒(さむ)い日(ひ)は風邪(かぜ)を引(ひ)きやすいです — Los días fríos es fácil resfriarse"},
 {"k": "弾く", "r": "ひく", "g": "1", "t": "tr", "es": "Tocar un instrumento", "ej": "ピアノを弾(ひ)きます — Toco el piano"},
 {"k": "引っ越しする", "r": "ひっこしする", "g": "3", "t": "tr", "es": "mudanza (mudarse)", "ej": "東京(とうきょう)に引(ひ)っ越(こ)しします — Me mudo a Tokio"},
 {"k": "引っ越す", "r": "ひっこす", "g": "1", "t": "intr", "es": "Mudarse", "ej": "来月(らいげつ)大阪(おおさか)に引(ひ)っ越(こ)します — Me mudo a Osaka el mes que viene"},
