@@ -3,6 +3,7 @@
 
     python3 scripts/build_gramatica.py          # rebuild index + ficha navigation
     python3 scripts/build_gramatica.py --list   # title and JLPT level of every ficha
+    python3 scripts/build_gramatica.py --grep といっても 確かに   # which fichas mention it
 
 The study order lives in gramatica/bloques.json: eleven blocks, each with its
 fichas in the order they are meant to be studied. Every gramatica/NN-*.html must
@@ -284,8 +285,34 @@ q.addEventListener("input", () => {{
 def main():
     ap = argparse.ArgumentParser(description=__doc__.split("\n")[0])
     ap.add_argument("--list", action="store_true", help="print every ficha with its level and title")
+    ap.add_argument("--grep", nargs="+", metavar="PATTERN",
+                    help="search the fichas' plain text (ruby readings and tags stripped, "
+                         "so 確かに matches <ruby>確<rt>たし</rt></ruby>かに); regex allowed")
     args = ap.parse_args()
     blocks, fichas = load()
+
+    if args.grep:
+        # Plain text per ficha: drop furigana, tags and entities so a search on
+        # the written form works whatever markup the ficha uses.
+        for pat in args.grep:
+            rx = re.compile(pat)
+            hits = 0
+            for b in blocks:
+                for n in b["fichas"]:
+                    src = (DIR / n).read_text(encoding="utf-8")
+                    src = re.sub(r"<!--gen-(\w+)-->.*?<!--/gen-\1-->", "", src, flags=re.S)
+                    plain = re.sub(r"<rt>.*?</rt>", "", src, flags=re.S)
+                    plain = re.sub(r"</?(?:ruby|rb|span|b|i|em|strong|s|u|small)\b[^>]*>", "", plain)
+                    plain = html.unescape(re.sub(r"<[^>]+>", " ", plain))
+                    plain = re.sub(r"\s+", " ", plain)
+                    found = [m.start() for m in rx.finditer(plain)]
+                    if found:
+                        hits += 1
+                        s = found[0]
+                        print(f"{pat}  {b['id']} {n:30} x{len(found):<3} …{plain[max(0, s - 25):s + 45]}…")
+            if not hits:
+                print(f"{pat}  — no ficha")
+        return
 
     if args.list:
         for b in blocks:
