@@ -166,10 +166,20 @@
   "id": "K",
   "emoji": "🎌",
   "title": "Remate",
-  "desc": "diez puntos sueltos que cierran el N3",
+  "desc": "catorce puntos sueltos que cierran el N3",
   "intro": "Estructuras que no encajan en ningún bloque anterior pero completan el nivel.",
   "fichas": [
    "62-remate-n3.html"
+  ]
+ },
+ {
+  "id": "N2",
+  "emoji": "🚀",
+  "title": "Más allá del N3",
+  "desc": "puntos N2 que han salido estudiando",
+  "intro": "Gramática de <b>N2</b> que ha aparecido en libros y ejercicios del N3, casi siempre como distractor. Va aparte para no mezclarla con el objetivo; sirve para reconocerla y para el siguiente nivel.",
+  "fichas": [
+   "69-gatai.html"
   ]
  }
 ]
