@@ -182,6 +182,7 @@ window.VERBS = [
 {"k": "汲む", "r": "くむ", "g": "1", "t": "tr", "es": "sacar (agua), coger (agua)", "ej": "井戸(いど)から水(みず)を汲(く)みます — Saco agua del pozo"},
 {"k": "比べる", "r": "くらべる", "g": "2", "t": "tr", "es": "Comparar", "ej": "値段(ねだん)を比(くら)べます — Comparo los precios"},
 {"k": "来る", "r": "くる", "g": "3", "t": "intr", "es": "Venir", "ej": "友達(ともだち)が家(いえ)に来(き)ます — Mi amigo viene a casa"},
+{"k": "狂う", "r": "くるう", "g": "1", "t": "intr", "es": "Volverse loco; desajustarse, fallar", "ej": "雨(あめ)で予定(よてい)が狂(くる)いました — Por la lluvia se me fastidiaron los planes"},
 {"k": "くれる", "r": "くれる", "g": "2", "t": "tr", "es": "Darme, darnos (gente cercana)", "ej": "兄(あに)が本(ほん)をくれます — Mi hermano me da un libro"},
 {"k": "計画する", "r": "けいかくする", "g": "3", "t": "tr", "es": "Planear, planificar", "ej": "旅行(りょこう)を計画(けいかく)します — Planeo un viaje"},
 {"k": "経験する", "r": "けいけんする", "g": "3", "t": "tr", "es": "Experimentar", "ej": "地震(じしん)を経験(けいけん)します — Experimento un terremoto"},
