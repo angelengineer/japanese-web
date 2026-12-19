@@ -8,19 +8,30 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&family=Noto+Serif+JP:wght@500;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/tokens.css?v=202612132007">
-  <link rel="stylesheet" href="css/style.css?v=202612132007">
+  <link rel="stylesheet" href="css/tokens.css?v=202612192131">
+  <link rel="stylesheet" href="css/style.css?v=202612192131">
+  <link rel="icon" href="css/mark.svg">
+  <script src="js/site.js?v=202612192131"></script>
 </head>
 <body>
+  <div class="mast"><div>
+    <a class="brand" href="index.html"><img src="css/mark.svg" width="36" height="36" alt="">Nihongo</a>
+    <nav class="switch" aria-label="Sección"><a href="index.html">Verbos</a><a href="adjetivos.html">Adjetivos</a><a href="gramatica/index.html">Gramática</a></nav>
+    <button type="button" id="theme" aria-label="Cambiar tema"><svg aria-hidden="true" viewBox="0 0 24 24">
+      <path class="moon" d="M21 13A9 9 0 1 1 11 3a7 7 0 0 0 10 10Z"/>
+      <path class="sun" d="M17 12a5 5 0 1 1-10 0 5 5 0 1 1 10 0ZM12 1v2m0 18v2M1 12h2m18 0h2M4 4l1.5 1.5m13 13L20 20M4 20l1.5-1.5m13-13L20 4"/>
+    </svg></button>
+  </div></div>
   <header class="top">
-    <h1><span lang="ja">活用</span> Ayuda</h1>
+    <h1><span lang="ja">活用</span> Guía de verbos</h1>
   </header>
 
   <main class="doc">
     <a class="back" href="index.html">← Volver a practicar</a>
 
+    <nav class="toc" aria-label="Contenido"><a href="#guia-0">Qué se pregunta</a><a href="#guia-1">Escritura</a><a href="#guia-2">Voces</a><a href="#guia-3">Formas</a><a href="#guia-4">Teclado</a></nav>
     <section>
-      <h2>Qué se pregunta</h2>
+      <h2 id="guia-0">Qué se pregunta</h2>
       <p>Cada tarjeta muestra un verbo en forma de diccionario y unas etiquetas que indican a qué forma hay que llevarlo:</p>
       <div class="demo">
         <span class="chip voice"><span class="ja">受身</span><span class="es">Pasiva</span></span>
@@ -40,7 +51,7 @@
     </section>
 
     <section>
-      <h2>Cómo escribir la respuesta</h2>
+      <h2 id="guia-1">Cómo escribir la respuesta</h2>
       <p>Escribe en <b>romaji</b> y se convierte a hiragana mientras tecleas. También vale un teclado japonés (IME) del sistema. Se acepta tanto en <b>kana</b> como en <b>kanji</b>:
         <span class="ex">いかれませんでした</span> o <span class="ex">行かれませんでした</span>. Los verbos en katakana (<span class="ex">チェックする</span>) se pueden escribir en hiragana.</p>
       <h3>Romaji que suele dar problemas</h3>
@@ -77,22 +88,23 @@
       </ul>
       <p class="muted">Después de responder se muestra siempre la respuesta correcta, las variantes válidas y la derivación paso a paso.</p>
       <h3>Frase de ejemplo</h3>
-      <p>La frase de ejemplo de Notion se reescribe con el verbo en la forma pedida (resaltado) y con su traducción, y debajo aparece la frase original. Las formas que no cierran una frase (て, ば, たら, たり, ながら) terminan en «…» y se traducen con «… y…», «Si…», «Cuando…», «…, entre otras cosas» y «Mientras…». Solo cambia el verbo, así que algunas frases suenan forzadas (una pasiva de un verbo intransitivo, o «la puerta quiere abrirse»): la traducción es literal a propósito.</p>
+      <p>Cuando se reconoce el verbo final, verás una versión de la frase con la forma pedida y, si está disponible, su traducción. Debajo aparece la frase original. El cambio es mecánico y puede alterar el sentido. Usa la frase original como modelo de uso natural.</p>
     </section>
 
     <section>
-      <h2>Referencia: voces</h2>
+      <h2 id="guia-2">Referencia: voces</h2>
       <p class="muted">Las voces convierten el verbo en otro verbo que después se conjuga normal: potencial, pasiva y causativas en uno del grupo 2 (る); たい en un adjetivo い; los auxiliares (〜ている, 〜てしまう…) y el keigo se conjugan como el verbo final (いる, しまう, なる, する…). Solo se preguntan con los verbos y formas en que tienen sentido: 〜てある con transitivos, 〜てみる o 〜てあげる con acciones voluntarias, el keigo en cortés.</p>
       <div id="voices"></div>
     </section>
 
     <section>
-      <h2>Referencia: formas</h2>
+      <h2 id="guia-3">Referencia: formas</h2>
       <div id="infls"></div>
     </section>
 
     <section>
-      <h2>Teclado</h2>
+      <h2 id="guia-4">Teclado y práctica</h2>
+      <p>Elige «Esenciales» para empezar con presente, pasado y forma て. En «Personalizar práctica» puedes elegir las formas y las pistas visibles. Los modos rápidos cambian las formas y mantienen tus preferencias de visualización.</p>
       <ul>
         <li><kbd>Enter</kbd> comprueba la respuesta; <kbd>Enter</kbd> otra vez pasa a la siguiente.</li>
         <li>«No lo sé» muestra la respuesta y cuenta como fallo.</li>
@@ -103,7 +115,7 @@
     <a class="back" href="index.html">← Volver a practicar</a>
   </main>
 
-  <script src="js/conjugate.js?v=202612132007"></script>
+  <script src="js/conjugate.js?v=202612192131"></script>
   <script>
   (function () {
     'use strict';
@@ -181,7 +193,7 @@
       // Keigo is polite only, so its sample row is the polite present.
       const pol = !comboValid({ voice: voice.id, infl: 'pres', neg: false, pol: false });
       const c = { voice: voice.id, infl: 'pres', neg: false, pol };
-      return `<h3><span class="ja">${voice.jp}</span>${voice.es} <span class="muted">— ${voice.gloss}</span></h3>` +
+      return `<h3 id="voz-${voice.id}"><span class="ja">${voice.jp}</span>${voice.es} <span class="muted">— ${voice.gloss}</span></h3>` +
         `<p class="muted">${VOICE_RULE[voice.id]}</p>` +
         table(`<tr><td class="lbl">${pol ? 'Presente cortés' : 'Presente'}</td>${SAMPLE.map((v) => cell(v, c)).join('')}</tr>`);
     }).join('');
@@ -195,7 +207,7 @@
         .filter(([neg, pol]) => comboValid({ voice: 'plain', infl: inf.id, neg, pol }))
         .map(([neg, pol, lbl]) => `<tr><td class="lbl">${lbl}</td>${SAMPLE.map((v) => cell(v, { voice: 'plain', infl: inf.id, neg, pol })).join('')}</tr>`)
         .join('');
-      return `<h3><span class="ja">${inf.jp}</span>${inf.es}${inf.gloss ? ` <span class="muted">— ${inf.gloss}</span>` : ''}</h3>` +
+      return `<h3 id="forma-${inf.id}"><span class="ja">${inf.jp}</span>${inf.es}${inf.gloss ? ` <span class="muted">— ${inf.gloss}</span>` : ''}</h3>` +
         `<p class="muted">${INFL_RULE[inf.id]}</p>` + table(rows);
     }).join('');
   })();

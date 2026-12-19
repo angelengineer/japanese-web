@@ -3,74 +3,95 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>形容詞 · Adjetivos</title>
+  <title>Práctica de adjetivos · Nihongo</title>
   <meta name="description" content="Práctica de conjugación de adjetivos japoneses (い y な) hasta el N3, con traducción al español.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&family=Noto+Serif+JP:wght@500;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/tokens.css?v=202612132007">
-  <link rel="stylesheet" href="css/style.css?v=202612132007">
+  <link rel="stylesheet" href="css/tokens.css?v=202612192131">
+  <link rel="stylesheet" href="css/style.css?v=202612192131">
+  <link rel="icon" href="css/mark.svg">
+  <script src="js/site.js?v=202612192131"></script>
 </head>
 <body>
-  <nav class="switch" aria-label="Sección">
-    <a href="./"><span lang="ja">動詞</span> Verbos</a>
-    <a href="adjetivos.html" aria-current="page"><span lang="ja">形容詞</span> Adjetivos</a>
-    <a href="gramatica/"><span lang="ja">文法</span> Gramática</a>
-  </nav>
-  <header class="top">
-    <h1><span lang="ja">形容詞</span> Adjetivos</h1>
-    <div class="stats" aria-live="polite">
-      <span title="Racha actual">🔥 <b id="streak">0</b></span>
-      <span title="Mejor racha">🏆 <b id="best">0</b></span>
-      <span title="Aciertos en esta sesión"><b id="score">0/0</b></span>
-      <a class="help" href="ayuda-adjetivos.html" title="Ayuda: qué respuesta se espera" aria-label="Ayuda">?</a>
-    </div>
+  <div class="mast"><div>
+    <a class="brand" href="index.html"><img src="css/mark.svg" width="36" height="36" alt="">Nihongo</a>
+    <nav class="switch" aria-label="Sección"><a href="index.html">Verbos</a><a href="adjetivos.html" aria-current="page">Adjetivos</a><a href="gramatica/index.html">Gramática</a></nav>
+    <button type="button" id="theme" aria-label="Cambiar tema"><svg aria-hidden="true" viewBox="0 0 24 24">
+      <path class="moon" d="M21 13A9 9 0 1 1 11 3a7 7 0 0 0 10 10Z"/>
+      <path class="sun" d="M17 12a5 5 0 1 1-10 0 5 5 0 1 1 10 0ZM12 1v2m0 18v2M1 12h2m18 0h2M4 4l1.5 1.5m13 13L20 20M4 20l1.5-1.5m13-13L20 4"/>
+    </svg></button>
+  </div></div>
+  <header class="hero">
+    <div><h1>Adjetivos <span lang="ja">形容詞</span></h1>
+    <p>Conjuga el adjetivo en la forma indicada.</p></div>
   </header>
 
-  <main>
-    <section class="card" id="card">
-      <div class="meta" id="meta"></div>
-      <div class="verb" id="verb" lang="ja"></div>
-      <div class="meaning" id="meaning"></div>
+  <main class="practice">
+    <div class="exercise">
+      <section class="card" id="card">
+        <div class="meta" id="meta"></div>
+        <div class="verb" id="verb" lang="ja"></div>
+        <div class="meaning" id="meaning"></div>
 
-      <div class="form" id="form"></div>
-      <div class="gloss" id="gloss"></div>
+        <div class="divider">Forma solicitada</div>
+        <div class="form" id="form" aria-live="polite"></div>
+        <div class="gloss" id="gloss"></div>
 
-      <form id="answer-form" autocomplete="off">
-        <input id="answer" lang="ja" type="text" inputmode="text" autocapitalize="off" autocorrect="off" spellcheck="false"
-               placeholder="Escribe en romaji o kana" aria-label="Respuesta">
-        <div class="buttons">
-          <button type="submit" id="submit">Comprobar</button>
-          <button type="button" id="skip" class="ghost">No lo sé</button>
+        <form id="answer-form" autocomplete="off">
+          <input id="answer" lang="ja" type="text" inputmode="text" autocapitalize="off" autocorrect="off" spellcheck="false"
+                 placeholder="Escribe en romaji, kana o kanji" aria-label="Respuesta" aria-describedby="verb form" required>
+          <div class="buttons">
+            <button type="submit" id="submit">Comprobar</button>
+            <button type="button" id="skip" class="ghost">No lo sé</button>
+          </div>
+        </form>
+        <p class="hint"><kbd>Enter</kbd> para comprobar y avanzar <span>·</span> <a id="help" href="ayuda-adjetivos.html">Cómo responder</a></p>
+      </section>
+      <section class="feedback" id="feedback" hidden aria-live="polite"></section>
+    </div>
+
+    <aside>
+      <section class="panel">
+        <h2><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 3v18h18M8 16v-5m5 5V5m5 11V8"/></svg>Tu sesión</h2>
+        <div class="stats" aria-live="polite">
+          <span><b id="score">0/0</b>Aciertos</span>
+          <span><b id="streak">0</b>Racha</span>
+          <span><b id="best">0</b>Récord</span>
         </div>
-      </form>
-      <p class="hint">Enter para comprobar · Enter otra vez para seguir · <a href="ayuda-adjetivos.html">¿Qué tengo que escribir?</a></p>
-    </section>
+        <button class="action" data-open="results">Estadísticas por forma <span>→</span></button>
+      </section>
 
-    <section class="feedback" id="feedback" hidden aria-live="polite"></section>
+      <section class="panel">
+        <h2><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M2 6h5m5 0h10M2 18h11m5 0h4M12 6a2.5 2.5 0 1 1-5 0 2.5 2.5 0 1 1 5 0ZM18 18a2.5 2.5 0 1 1-5 0 2.5 2.5 0 1 1 5 0Z"/></svg>Modo de práctica</h2>
+        <div id="modes" role="group" aria-label="Modo de práctica"></div>
+        <button class="action" data-open="settings-panel">Personalizar práctica <span>→</span></button>
+      </section>
+    </aside>
 
-    <details class="panel" id="settings-panel">
-      <summary>Ajustes</summary>
+    <dialog id="settings-panel" aria-labelledby="setting-title">
+      <div class="dialog-head"><h2 id="setting-title">Personalizar práctica</h2><button class="close" aria-label="Cerrar">×</button></div>
       <div id="settings"></div>
-      <p class="count" id="pool-count"></p>
-    </details>
-
-    <details class="panel">
-      <summary>Estadísticas por forma</summary>
+      <div class="dialog-foot"><p class="count" id="pool-count" role="status"></p><button class="close">Listo</button></div>
+    </dialog>
+    <dialog id="results" aria-labelledby="results-title">
+      <div class="dialog-head"><h2 id="results-title">Estadísticas por forma</h2><button class="close" aria-label="Cerrar">×</button></div>
+      <p class="count">Historial de adjetivos en este navegador, de menor a mayor porcentaje de aciertos.</p>
       <div id="form-stats"></div>
       <button type="button" class="ghost small" id="reset-stats">Borrar estadísticas</button>
-    </details>
+    </dialog>
+    <noscript>Activa JavaScript para practicar o consulta las <a href="gramatica/index.html">fichas de gramática</a>.</noscript>
   </main>
 
   <footer>
-    <span id="item-count"></span> adjetivos de mi lista de Notion
+    <span id="item-count"></span> adjetivos · <a href="gramatica/05-adjetivos.html">Adjetivos い y な</a> · <a href="ayuda-adjetivos.html">Guía de práctica</a>
   </footer>
 
-  <script src="js/vendor/wanakana.min.js?v=202612132007"></script>
-  <script src="data/adjectives.js?v=202612132007"></script>
-  <script src="js/conjugate.js?v=202612132007"></script>
-  <script src="js/adjconj.js?v=202612132007"></script>
-  <script src="js/drill-adjetivos.js?v=202612132007"></script>
-  <script src="js/app.js?v=202612132007"></script>
+  <script src="js/vendor/wanakana.min.js?v=202612192131"></script>
+  <script src="data/adjectives.js?v=202612192131"></script>
+  <script src="js/conjugate.js?v=202612192131"></script>
+  <script src="js/adjconj.js?v=202612192131"></script>
+  <script src="js/drill-adjetivos.js?v=202612192131"></script>
+  <script src="js/app.js?v=202612192131"></script>
 </body>
 </html>

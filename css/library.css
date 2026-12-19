@@ -1,0 +1,59 @@
+.library { display: grid; grid-template-columns: 280px minmax(0,1fr); align-items: start; gap: 24px; max-width: none; }
+.library [hidden] { display: none; }
+.library aside { position: sticky; top: 10px; max-height: calc(100dvh - 20px); overflow: auto; }
+#topics, .block, #resume { border: 1px solid var(--border); border-radius: 14px; background: var(--surface); padding: 14px; }
+#resume:not([hidden]) { display: block; color: var(--accent); margin-bottom: 12px; font-size: .9rem; font-weight: 600; text-decoration: none; }
+#resume:hover { text-decoration: underline; }
+summary { cursor: pointer; }
+#topics summary { font-weight: bold; padding: 3px 6px; }
+#topics nav { margin-top: 8px; }
+#topics a:not([hidden]) { display: flex; align-items: center; gap: 10px; padding: 7px 6px; text-decoration: none; border-radius: 8px;
+  color: var(--text); font-size: .87rem; }
+#topics small { margin-left: auto; color: var(--muted); font-variant-numeric: tabular-nums; }
+.library b { color: var(--accent); }
+.library a b, .block h2 b { display: inline-grid; place-items: center; font: bold .85rem var(--ui);
+  background: var(--accent-soft); border-radius: 7px; width: 28px; height: 28px; flex-shrink: 0; }
+.tools { position: sticky; z-index: 1; top: 0; background: var(--bg); padding: 8px 0; }
+#q { background: var(--surface); padding: 13px 15px; border: 1px solid var(--border); border-radius: 12px;
+  width: 100%; color: var(--text); font: inherit; }
+#q::placeholder { color: var(--muted); }
+.filters, .summary { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; margin-top: 10px; }
+.summary { justify-content: space-between; font-size: .86rem; color: var(--muted); min-height: 28px; margin-top: 4px; }
+.filters button { border-radius: 20px; font-size: .86rem; padding: 6px 15px; }
+.filters button[aria-pressed=false] { color: var(--text); background: var(--surface); border-color: var(--border); }
+.filters button:hover { border-color: var(--accent); }
+#saved { margin-left: auto; }
+#clear { font-size: inherit; padding: 3px; border: none; background: transparent; color: var(--accent); }
+.block { margin-bottom: 18px; padding: 18px 22px 6px; scroll-margin-top: 168px; }
+.block h2 { font-size: 1.17rem; margin: 0; }
+.block h2 b { vertical-align: 2px; margin-right: 5px; }
+.block details { font-size: .9rem; margin: 6px 0 12px; }
+.block summary { color: var(--muted); }
+.block summary::first-letter { text-transform: uppercase; }
+.block ol { padding: 0; margin: 0; list-style: none; }
+.block li { display: flex; align-items: center; border-top: 1px solid var(--line); }
+.block a { flex: 1; display: grid; grid-template-columns: auto 1fr auto; gap: 12px; align-items: center; padding: 14px 6px;
+  color: var(--text); text-decoration: none; }
+.block strong { color: var(--accent); font-size: 1.1rem; }
+.num { font-size: .82rem; color: var(--muted); font-variant-numeric: tabular-nums; }
+.sub { display: block; margin-top: 3px; font-size: .92rem; }
+.lv { background: var(--chip-pol); color: var(--chip-pol-t); font-size: .77rem; font-weight: 600; border-radius: 6px; padding: 3px 7px; white-space: nowrap; }
+.save { display: grid; place-items: center; padding: 10px; border: none; background: none; color: var(--muted); }
+.save[aria-pressed=true] { color: var(--accent); }
+.save[aria-pressed=true] svg { fill: currentColor; }
+.block a:hover, .save:hover, #topics a:hover, #topics a[aria-current] { background: var(--tint); }
+@media (max-width: 860px) {
+  .library { display: block; }
+  .library aside { position: static; max-height: none; }
+  #topics { padding: 8px 12px; }
+}
+@media (max-width: 540px) {
+  .filters { gap: 4px; }
+  .filters button { font-size: .8rem; padding: 7px 2vw; }
+  .block { padding: 14px 10px 4px; scroll-margin-top: 178px; }
+  .block a { grid-template-columns: auto 1fr; gap: 5px 10px; align-items: baseline; }
+  .lv { grid-column: 2; justify-self: start; }
+  .block li { align-items: start; }
+  .save { margin-top: 5px; }
+}
+@media (max-height: 480px) { .tools { position: static; } .block { scroll-margin-top: 0; } }

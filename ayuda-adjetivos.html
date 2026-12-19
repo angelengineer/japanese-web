@@ -8,20 +8,31 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&family=Noto+Serif+JP:wght@500;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/tokens.css?v=202612132007">
-  <link rel="stylesheet" href="css/style.css?v=202612132007">
+  <link rel="stylesheet" href="css/tokens.css?v=202612192131">
+  <link rel="stylesheet" href="css/style.css?v=202612192131">
+  <link rel="icon" href="css/mark.svg">
+  <script src="js/site.js?v=202612192131"></script>
 </head>
 <body>
+  <div class="mast"><div>
+    <a class="brand" href="index.html"><img src="css/mark.svg" width="36" height="36" alt="">Nihongo</a>
+    <nav class="switch" aria-label="Sección"><a href="index.html">Verbos</a><a href="adjetivos.html">Adjetivos</a><a href="gramatica/index.html">Gramática</a></nav>
+    <button type="button" id="theme" aria-label="Cambiar tema"><svg aria-hidden="true" viewBox="0 0 24 24">
+      <path class="moon" d="M21 13A9 9 0 1 1 11 3a7 7 0 0 0 10 10Z"/>
+      <path class="sun" d="M17 12a5 5 0 1 1-10 0 5 5 0 1 1 10 0ZM12 1v2m0 18v2M1 12h2m18 0h2M4 4l1.5 1.5m13 13L20 20M4 20l1.5-1.5m13-13L20 4"/>
+    </svg></button>
+  </div></div>
   <header class="top">
-    <h1><span lang="ja">形容詞</span> Ayuda</h1>
+    <h1><span lang="ja">形容詞</span> Guía de adjetivos</h1>
   </header>
 
   <main class="doc">
     <a class="back" href="adjetivos.html">← Volver a practicar</a>
 
+    <nav class="toc" aria-label="Contenido"><a href="#guia-0">Qué se pregunta</a><a href="#guia-1">Lo que más se falla</a><a href="#guia-2">Escritura</a><a href="#guia-3">Bases</a><a href="#guia-4">Formas</a><a href="#guia-5">Teclado</a></nav>
     <section>
-      <h2>Qué se pregunta</h2>
-      <p>Cada tarjeta muestra un adjetivo de la lista de Notion (los な con su な: <span class="ex">静かな</span>) y unas etiquetas que indican a qué forma hay que llevarlo:</p>
+      <h2 id="guia-0">Qué se pregunta</h2>
+      <p>Cada tarjeta muestra un adjetivo (los な con su な: <span class="ex">静かな</span>) y unas etiquetas que indican a qué forma hay que llevarlo:</p>
       <div class="demo">
         <span class="chip voice"><span class="ja">〜すぎる</span><span class="es">Exceso</span></span>
         <span class="chip infl"><span class="ja">過去</span><span class="es">Pasado</span></span>
@@ -40,7 +51,7 @@
     </section>
 
     <section>
-      <h2>Lo que más se falla</h2>
+      <h2 id="guia-1">Lo que más se falla</h2>
       <ul>
         <li><b>いい se conjuga sobre よ</b>: <span class="ex">よくない</span>, <span class="ex">よかった</span>, <span class="ex">よければ</span>, <span class="ex">よさそう</span>. Igual sus compuestos: <span class="ex">かっこよかった</span>, <span class="ex">頭がよくて</span>. Solo el presente y lo que va detrás de él (〜ので, 〜かもしれない…) mantiene いい.</li>
         <li><b>Pasado cortés de い</b>: <span class="ex">高かったです</span>, nunca <span class="ex">高いでした</span>.</li>
@@ -59,7 +70,7 @@
     </section>
 
     <section>
-      <h2>Cómo escribir la respuesta</h2>
+      <h2 id="guia-2">Cómo escribir la respuesta</h2>
       <p>Escribe en <b>romaji</b> y se convierte a hiragana mientras tecleas. También vale un teclado japonés (IME). Se acepta tanto en <b>kana</b> como en <b>kanji</b>: <span class="ex">たかくない</span> o <span class="ex">高くない</span>.</p>
       <h3>Romaji que suele dar problemas</h3>
       <div class="scroll"><table class="ref romaji">
@@ -85,22 +96,23 @@
         <li>Adjetivos en ない: <span class="ex">つまらなそう</span> y <span class="ex">つまらなさそう</span>; <span class="ex">よすぎる</span> y <span class="ex">よさすぎる</span>.</li>
       </ul>
       <h3>Frase de ejemplo</h3>
-      <p>Si la frase de ejemplo de Notion termina en el adjetivo (<span class="ex">…は面倒です</span>), se reescribe con la forma pedida (resaltada) y debajo aparece la original con su traducción. Las formas que no cierran una frase (て, ば, たら, たり, adverbio, ので, のに, から) terminan en «…».</p>
+      <p>Si la frase de ejemplo termina en el adjetivo (<span class="ex">…は面倒です</span>), se reescribe con la forma pedida (resaltada) y debajo aparece la original con su traducción. Las formas que no cierran una frase (て, ば, たら, たり, adverbio, ので, のに, から) terminan en «…».</p>
     </section>
 
     <section>
-      <h2>Referencia: bases</h2>
+      <h2 id="guia-3">Referencia: bases</h2>
       <p class="muted">〜すぎる hace un verbo del grupo 2 y 〜くなる / 〜になる uno del grupo 1, que se conjugan como cualquier verbo.</p>
       <div id="voices"></div>
     </section>
 
     <section>
-      <h2>Referencia: formas</h2>
+      <h2 id="guia-4">Referencia: formas</h2>
       <div id="infls"></div>
     </section>
 
     <section>
-      <h2>Teclado</h2>
+      <h2 id="guia-5">Teclado y práctica</h2>
+      <p>Elige «Esenciales» para empezar con presente, pasado y forma て. En «Personalizar práctica» puedes elegir las formas y las pistas visibles. Los modos rápidos cambian las formas y mantienen tus preferencias de visualización.</p>
       <ul>
         <li><kbd>Enter</kbd> comprueba la respuesta; <kbd>Enter</kbd> otra vez pasa a la siguiente.</li>
         <li>«No lo sé» muestra la respuesta y cuenta como fallo.</li>
@@ -111,8 +123,8 @@
     <a class="back" href="adjetivos.html">← Volver a practicar</a>
   </main>
 
-  <script src="js/conjugate.js?v=202612132007"></script>
-  <script src="js/adjconj.js?v=202612132007"></script>
+  <script src="js/conjugate.js?v=202612192131"></script>
+  <script src="js/adjconj.js?v=202612192131"></script>
   <script>
   (function () {
     'use strict';
@@ -159,7 +171,7 @@
     document.getElementById('voices').innerHTML = VOICES.filter((v) => v.id !== 'plain').map((voice) => {
       const rows = [[false, 'Presente'], [true, 'Negativo']]
         .map(([neg, lbl]) => `<tr><td class="lbl">${lbl}</td>${SAMPLE.map((a) => cell(a, { voice: voice.id, infl: 'pres', neg, pol: false })).join('')}</tr>`).join('');
-      return `<h3><span class="ja">${voice.jp}</span>${voice.es} <span class="muted">— ${voice.gloss}</span></h3>` +
+      return `<h3 id="voz-${voice.id}"><span class="ja">${voice.jp}</span>${voice.es} <span class="muted">— ${voice.gloss}</span></h3>` +
         `<p class="muted">${VOICE_RULE[voice.id]}</p>` + table(rows);
     }).join('');
 
@@ -172,7 +184,7 @@
         .filter(([neg, pol]) => comboValid({ voice: 'plain', infl: inf.id, neg, pol }))
         .map(([neg, pol, lbl]) => `<tr><td class="lbl">${lbl}</td>${SAMPLE.map((a) => cell(a, { voice: 'plain', infl: inf.id, neg, pol })).join('')}</tr>`)
         .join('');
-      return `<h3><span class="ja">${inf.jp}</span>${inf.es}${inf.gloss ? ` <span class="muted">— ${inf.gloss}</span>` : ''}</h3>` +
+      return `<h3 id="forma-${inf.id}"><span class="ja">${inf.jp}</span>${inf.es}${inf.gloss ? ` <span class="muted">— ${inf.gloss}</span>` : ''}</h3>` +
         `<p class="muted">${INFL_RULE[inf.id]}</p>` + table(rows);
     }).join('');
   })();

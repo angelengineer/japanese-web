@@ -1,12 +1,12 @@
 /* Colour and font tokens shared by the whole site: drill, help page and grammar fichas. */
 :root {
-  --bg: #f6f3ee;
+  --bg: #f7f5ef;
   --surface: #ffffff;
-  --text: #1f1c19;
+  --text: #252c30;
   --muted: #6d665e;
   --border: #e3ddd4;
-  --accent: #b8412c;       /* 朱色 */
-  --accent-soft: #f6e3de;
+  --accent: #b43826;       /* 朱色 */
+  --accent-soft: #fbece6;
   --ok: #2f7d4f;
   --ok-soft: #e1f1e6;
   --bad: #b3261e;
@@ -15,7 +15,7 @@
   --chip-infl: #f3e9fb;    --chip-infl-t: #5d2a86;
   --chip-neg: #fbeee2;     --chip-neg-t: #8a4414;
   --chip-pol: #e4f4f1;     --chip-pol-t: #1d6559;
-  --shadow: 0 1px 2px rgba(0,0,0,.05), 0 6px 24px rgba(0,0,0,.06);
+  --shadow: 0 2px 3px #35220804, 0 6px 20px #35220806;
   --jp: "Noto Sans JP", "Hiragino Sans", "Yu Gothic", sans-serif;
   --jp-serif: "Noto Serif JP", "Hiragino Mincho ProN", serif;
   /* used by the grammar fichas */
@@ -41,7 +41,7 @@
     --shadow: 0 1px 2px rgba(0,0,0,.4), 0 6px 24px rgba(0,0,0,.3);
     --line: #302b27; --tint: #2a2622; --accent-mid: #4c2c24; --accent-line: rgba(224,118,95,.22);
     --bad-line: #5a2e2a; --on-accent: #1b1412; --on-accent-muted: #3d2620;
-    color-scheme: dark;
+    color-scheme: dark; --scenery: brightness(.78);
   }
 }
 :root[data-theme="dark"] {
@@ -54,5 +54,5 @@
   --chip-pol: #17322d;   --chip-pol-t: #93d8c9;
   --line: #302b27; --tint: #2a2622; --accent-mid: #4c2c24; --accent-line: rgba(224,118,95,.22);
   --bad-line: #5a2e2a; --on-accent: #1b1412; --on-accent-muted: #3d2620;
-  color-scheme: dark;
+  color-scheme: dark; --scenery: brightness(.78);
 }

@@ -18,6 +18,11 @@
     classLegend: 'Grupos de verbos',
     metaLabel: 'Grupo y tipo',
     meta: (v) => [GROUP_NAME[v.g], TYPE_NAME[v.t]].filter(Boolean).join(' · '),
+    inflectionGuide: voice => voice === 'tai' ? 'ayuda-adjetivos.html' : 'ayuda.html',
+    modes: [
+      { name: 'Voces', hint: 'Potencial, pasiva y causativas', voices: ['pot', 'pas', 'cau', 'cp'], infls: ['pres', 'past'] },
+      { name: 'Auxiliares con て', hint: 'ている, ておく, てみる…', voices: C.VOICES.filter(v => v.cat === 'te').map(v => v.id), infls: ['pres', 'past'] },
+    ],
     voiceGroups: [[undefined, 'Voz / base'], ['te', 'Auxiliares con て'], ['aux', 'Otras construcciones'], ['keigo', 'Keigo']],
     inflGroups: [[undefined, 'Forma'], ['expr', 'Expresiones']],
     // Ids a browser had before `seen` was recorded; anything newer starts enabled.

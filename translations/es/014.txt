@@ -1,0 +1,440 @@
+== 成長する|せいちょうする
+src: 子供はあっという間に
+plain: Los niños crecen en un abrir y cerrar de ojos | Los niños no crecen en un abrir y cerrar de ojos | Los niños crecieron en un abrir y cerrar de ojos | Los niños no crecieron en un abrir y cerrar de ojos | Los niños van a crecer en un abrir y cerrar de ojos | ¡Que los niños crezcan en un abrir y cerrar de ojos! | ¡Que los niños no crezcan en un abrir y cerrar de ojos!
+pot: Los niños pueden crecer en un abrir y cerrar de ojos | Los niños no pueden crecer en un abrir y cerrar de ojos | Los niños pudieron crecer en un abrir y cerrar de ojos | Los niños no pudieron crecer en un abrir y cerrar de ojos
+pas: Los niños me crecen en un abrir y cerrar de ojos | Los niños no me crecen en un abrir y cerrar de ojos | Los niños me crecieron en un abrir y cerrar de ojos | Los niños no me crecieron en un abrir y cerrar de ojos
+cau: Hago que los niños crezcan en un abrir y cerrar de ojos | No hago que los niños crezcan en un abrir y cerrar de ojos | Hice que los niños crecieran en un abrir y cerrar de ojos | No hice que los niños crecieran en un abrir y cerrar de ojos | Voy a hacer que los niños crezcan en un abrir y cerrar de ojos | ¡Haz que los niños crezcan en un abrir y cerrar de ojos! | ¡No hagas que los niños crezcan en un abrir y cerrar de ojos!
+cp: Los niños se ven obligados a crecer en un abrir y cerrar de ojos | Los niños no se ven obligados a crecer en un abrir y cerrar de ojos | Los niños se vieron obligados a crecer en un abrir y cerrar de ojos | Los niños no se vieron obligados a crecer en un abrir y cerrar de ojos
+tai: Los niños quieren crecer en un abrir y cerrar de ojos | Los niños no quieren crecer en un abrir y cerrar de ojos | Los niños querían crecer en un abrir y cerrar de ojos | Los niños no querían crecer en un abrir y cerrar de ojos
+
+== 助かる|たすかる
+src: 手伝ってくれて本当に
+plain: Con tu ayuda, salgo de un buen apuro | Con tu ayuda, no salgo de un buen apuro | Con tu ayuda, salí de un buen apuro | Con tu ayuda, no salí de un buen apuro | Con tu ayuda, voy a salir de un buen apuro | ¡Con tu ayuda, sal de un buen apuro! | ¡Con tu ayuda, no salgas de un buen apuro!
+pot: Con tu ayuda, puedo salir de un buen apuro | Con tu ayuda, no puedo salir de un buen apuro | Con tu ayuda, pude salir de un buen apuro | Con tu ayuda, no pude salir de un buen apuro
+pas: Con tu ayuda, me sacan de un buen apuro | Con tu ayuda, no me sacan de un buen apuro | Con tu ayuda, me sacaron de un buen apuro | Con tu ayuda, no me sacaron de un buen apuro
+cau: Con tu ayuda, le hago salir de un buen apuro | Con tu ayuda, no le hago salir de un buen apuro | Con tu ayuda, le hice salir de un buen apuro | Con tu ayuda, no le hice salir de un buen apuro | Con tu ayuda, voy a hacerle salir de un buen apuro | ¡Con tu ayuda, hazle salir de un buen apuro! | ¡Con tu ayuda, no le hagas salir de un buen apuro!
+cp: Con tu ayuda, me obligan a salir de un buen apuro | Con tu ayuda, no me obligan a salir de un buen apuro | Con tu ayuda, me obligaron a salir de un buen apuro | Con tu ayuda, no me obligaron a salir de un buen apuro
+tai: Con tu ayuda, quiero salir de un buen apuro | Con tu ayuda, no quiero salir de un buen apuro | Con tu ayuda, quería salir de un buen apuro | Con tu ayuda, no quería salir de un buen apuro
+
+== 畳む|たたむ
+src: 洗濯物を
+plain: Doblo la ropa recién lavada | No doblo la ropa recién lavada | Doblé la ropa recién lavada | No doblé la ropa recién lavada | Voy a doblar la ropa recién lavada | ¡Dobla la ropa recién lavada! | ¡No dobles la ropa recién lavada!
+pot: Puedo doblar la ropa recién lavada | No puedo doblar la ropa recién lavada | Pude doblar la ropa recién lavada | No pude doblar la ropa recién lavada
+pas: Me doblan la ropa recién lavada | No me doblan la ropa recién lavada | Me doblaron la ropa recién lavada | No me doblaron la ropa recién lavada
+cau: Le hago doblar la ropa recién lavada | No le hago doblar la ropa recién lavada | Le hice doblar la ropa recién lavada | No le hice doblar la ropa recién lavada | Voy a hacerle doblar la ropa recién lavada | ¡Hazle doblar la ropa recién lavada! | ¡No le hagas doblar la ropa recién lavada!
+cp: Me obligan a doblar la ropa recién lavada | No me obligan a doblar la ropa recién lavada | Me obligaron a doblar la ropa recién lavada | No me obligaron a doblar la ropa recién lavada
+tai: Quiero doblar la ropa recién lavada | No quiero doblar la ropa recién lavada | Quería doblar la ropa recién lavada | No quería doblar la ropa recién lavada
+
+== 立ち上がる|たちあがる
+src: 名前を呼ばれて、
+plain: Al oír mi nombre, me pongo de pie | Al oír mi nombre, no me pongo de pie | Al oír mi nombre, me puse de pie | Al oír mi nombre, no me puse de pie | Al oír mi nombre, voy a ponerme de pie | ¡Al oír tu nombre, ponte de pie! | ¡Al oír tu nombre, no te pongas de pie!
+pot: Al oír mi nombre, puedo ponerme de pie | Al oír mi nombre, no puedo ponerme de pie | Al oír mi nombre, pude ponerme de pie | Al oír mi nombre, no pude ponerme de pie
+pas: Al oír mi nombre, veo que alguien se pone de pie | Al oír mi nombre, no veo que alguien se pone de pie | Al oír mi nombre, vi que alguien se puso de pie | Al oír mi nombre, no vi que alguien se puso de pie
+cau: Al oír su nombre, le hago ponerse de pie | Al oír su nombre, no le hago ponerse de pie | Al oír su nombre, le hice ponerse de pie | Al oír su nombre, no le hice ponerse de pie | Al oír su nombre, voy a hacerle ponerse de pie | ¡Al oír su nombre, hazle ponerse de pie! | ¡Al oír su nombre, no le hagas ponerse de pie!
+cp: Al oír mi nombre, me obligan a ponerme de pie | Al oír mi nombre, no me obligan a ponerme de pie | Al oír mi nombre, me obligaron a ponerme de pie | Al oír mi nombre, no me obligaron a ponerme de pie
+tai: Al oír mi nombre, quiero ponerme de pie | Al oír mi nombre, no quiero ponerme de pie | Al oír mi nombre, quería ponerme de pie | Al oír mi nombre, no quería ponerme de pie
+
+== 頼る|たよる
+src: いつまでも親に
+plain: Dependo de mis padres indefinidamente | No dependo de mis padres indefinidamente | Dependí de mis padres indefinidamente | No dependí de mis padres indefinidamente | Voy a depender de mis padres indefinidamente | ¡Depende de tus padres indefinidamente! | ¡No dependas de tus padres indefinidamente!
+pot: Puedo depender de mis padres indefinidamente | No puedo depender de mis padres indefinidamente | Pude depender de mis padres indefinidamente | No pude depender de mis padres indefinidamente
+pas: Mis padres dependen de mí todo el tiempo | Mis padres no dependen de mí todo el tiempo | Mis padres dependieron de mí todo el tiempo | Mis padres no dependieron de mí todo el tiempo
+cau: Le hago depender de sus padres indefinidamente | No le hago depender de sus padres indefinidamente | Le hice depender de sus padres indefinidamente | No le hice depender de sus padres indefinidamente | Voy a hacerle depender de sus padres indefinidamente | ¡Hazle depender de sus padres indefinidamente! | ¡No le hagas depender de sus padres indefinidamente!
+cp: Me obligan a depender de mis padres indefinidamente | No me obligan a depender de mis padres indefinidamente | Me obligaron a depender de mis padres indefinidamente | No me obligaron a depender de mis padres indefinidamente
+tai: Quiero depender de mis padres indefinidamente | No quiero depender de mis padres indefinidamente | Quería depender de mis padres indefinidamente | No quería depender de mis padres indefinidamente
+
+== 縮む|ちぢむ
+src: セーターを洗ったら、
+plain: Al lavarlo, el jersey encoge | Al lavarlo, el jersey no encoge | Al lavarlo, el jersey encogió | Al lavarlo, el jersey no encogió | Al lavarlo, el jersey va a encoger | ¡Al lavarlo, que el jersey encoja! | ¡Al lavarlo, que el jersey no encoja!
+pot: Al lavarlo, el jersey puede encoger | Al lavarlo, el jersey no puede encoger | Al lavarlo, el jersey pudo encoger | Al lavarlo, el jersey no pudo encoger
+pas: Al lavarlo, se me encoge el jersey | Al lavarlo, no se me encoge el jersey | Al lavarlo, se me encogió el jersey | Al lavarlo, no se me encogió el jersey
+cau: Al lavarlo, hago que el jersey encoja | Al lavarlo, no hago que el jersey encoja | Al lavarlo, hice que el jersey encogiera | Al lavarlo, no hice que el jersey encogiera | Al lavarlo, voy a hacer que el jersey encoja | ¡Al lavarlo, haz que el jersey encoja! | ¡Al lavarlo, no hagas que el jersey encoja!
+cp: Al lavarlo, el jersey se ve obligado a encoger | Al lavarlo, el jersey no se ve obligado a encoger | Al lavarlo, el jersey se vio obligado a encoger | Al lavarlo, el jersey no se vio obligado a encoger
+tai: Al lavarlo, el jersey quiere encoger | Al lavarlo, el jersey no quiere encoger | Al lavarlo, el jersey quería encoger | Al lavarlo, el jersey no quería encoger
+
+== 縮める|ちぢめる
+src: スピーチを五分に
+plain: Reduzco el discurso a cinco minutos | No reduzco el discurso a cinco minutos | Reduje el discurso a cinco minutos | No reduje el discurso a cinco minutos | Voy a reducir el discurso a cinco minutos | ¡Reduce el discurso a cinco minutos! | ¡No reduzcas el discurso a cinco minutos!
+pot: Puedo reducir el discurso a cinco minutos | No puedo reducir el discurso a cinco minutos | Pude reducir el discurso a cinco minutos | No pude reducir el discurso a cinco minutos
+pas: El discurso se reduce a cinco minutos | El discurso no se reduce a cinco minutos | El discurso se redujo a cinco minutos | El discurso no se redujo a cinco minutos
+cau: Le hago reducir el discurso a cinco minutos | No le hago reducir el discurso a cinco minutos | Le hice reducir el discurso a cinco minutos | No le hice reducir el discurso a cinco minutos | Voy a hacerle reducir el discurso a cinco minutos | ¡Hazle reducir el discurso a cinco minutos! | ¡No le hagas reducir el discurso a cinco minutos!
+cp: Me obligan a reducir el discurso a cinco minutos | No me obligan a reducir el discurso a cinco minutos | Me obligaron a reducir el discurso a cinco minutos | No me obligaron a reducir el discurso a cinco minutos
+tai: Quiero reducir el discurso a cinco minutos | No quiero reducir el discurso a cinco minutos | Quería reducir el discurso a cinco minutos | No quería reducir el discurso a cinco minutos
+
+== 調理する|ちょうりする
+src: このレストランでは新鮮な魚を
+plain: En este restaurante, cocino pescado fresco | En este restaurante, no cocino pescado fresco | En este restaurante, cociné pescado fresco | En este restaurante, no cociné pescado fresco | En este restaurante, voy a cocinar pescado fresco | ¡En este restaurante, cocina pescado fresco! | ¡En este restaurante, no cocines pescado fresco!
+pot: En este restaurante, puedo cocinar pescado fresco | En este restaurante, no puedo cocinar pescado fresco | En este restaurante, pude cocinar pescado fresco | En este restaurante, no pude cocinar pescado fresco
+pas: En este restaurante, se cocina pescado fresco | En este restaurante, no se cocina pescado fresco | En este restaurante, se cocinó pescado fresco | En este restaurante, no se cocinó pescado fresco
+cau: En este restaurante, le hago cocinar pescado fresco | En este restaurante, no le hago cocinar pescado fresco | En este restaurante, le hice cocinar pescado fresco | En este restaurante, no le hice cocinar pescado fresco | En este restaurante, voy a hacerle cocinar pescado fresco | ¡En este restaurante, hazle cocinar pescado fresco! | ¡En este restaurante, no le hagas cocinar pescado fresco!
+cp: En este restaurante, me obligan a cocinar pescado fresco | En este restaurante, no me obligan a cocinar pescado fresco | En este restaurante, me obligaron a cocinar pescado fresco | En este restaurante, no me obligaron a cocinar pescado fresco
+tai: En este restaurante, quiero cocinar pescado fresco | En este restaurante, no quiero cocinar pescado fresco | En este restaurante, quería cocinar pescado fresco | En este restaurante, no quería cocinar pescado fresco
+
+== 使い分ける|つかいわける
+src: 相手によって言葉を
+plain: Elijo las palabras según mi interlocutor | No elijo las palabras según mi interlocutor | Elegí las palabras según mi interlocutor | No elegí las palabras según mi interlocutor | Voy a elegir las palabras según mi interlocutor | ¡Elige las palabras según tu interlocutor! | ¡No elijas las palabras según tu interlocutor!
+pot: Puedo elegir las palabras según mi interlocutor | No puedo elegir las palabras según mi interlocutor | Pude elegir las palabras según mi interlocutor | No pude elegir las palabras según mi interlocutor
+pas: Las palabras se eligen según el interlocutor | Las palabras no se eligen según el interlocutor | Las palabras se eligieron según el interlocutor | Las palabras no se eligieron según el interlocutor
+cau: Le hago elegir las palabras según su interlocutor | No le hago elegir las palabras según su interlocutor | Le hice elegir las palabras según su interlocutor | No le hice elegir las palabras según su interlocutor | Voy a hacerle elegir las palabras según su interlocutor | ¡Hazle elegir las palabras según su interlocutor! | ¡No le hagas elegir las palabras según su interlocutor!
+cp: Me obligan a elegir las palabras según mi interlocutor | No me obligan a elegir las palabras según mi interlocutor | Me obligaron a elegir las palabras según mi interlocutor | No me obligaron a elegir las palabras según mi interlocutor
+tai: Quiero elegir las palabras según mi interlocutor | No quiero elegir las palabras según mi interlocutor | Quería elegir las palabras según mi interlocutor | No quería elegir las palabras según mi interlocutor
+
+== 作り上げる|つくりあげる
+src: みんなで新しいチームを
+plain: Formo un nuevo equipo con los demás | No formo un nuevo equipo con los demás | Formé un nuevo equipo con los demás | No formé un nuevo equipo con los demás | Voy a formar un nuevo equipo con los demás | ¡Forma un nuevo equipo con los demás! | ¡No formes un nuevo equipo con los demás!
+pot: Puedo formar un nuevo equipo con los demás | No puedo formar un nuevo equipo con los demás | Pude formar un nuevo equipo con los demás | No pude formar un nuevo equipo con los demás
+pas: Se forma un nuevo equipo entre todos | No se forma un nuevo equipo entre todos | Se formó un nuevo equipo entre todos | No se formó un nuevo equipo entre todos
+cau: Le hago formar un nuevo equipo con los demás | No le hago formar un nuevo equipo con los demás | Le hice formar un nuevo equipo con los demás | No le hice formar un nuevo equipo con los demás | Voy a hacerle formar un nuevo equipo con los demás | ¡Hazle formar un nuevo equipo con los demás! | ¡No le hagas formar un nuevo equipo con los demás!
+cp: Me obligan a formar un nuevo equipo con los demás | No me obligan a formar un nuevo equipo con los demás | Me obligaron a formar un nuevo equipo con los demás | No me obligaron a formar un nuevo equipo con los demás
+tai: Quiero formar un nuevo equipo con los demás | No quiero formar un nuevo equipo con los demás | Quería formar un nuevo equipo con los demás | No quería formar un nuevo equipo con los demás
+
+== 伝わる|つたわる
+src: 地震のニュースはすぐに世界中に
+plain: La noticia del terremoto se difunde enseguida por todo el mundo | La noticia del terremoto no se difunde enseguida por todo el mundo | La noticia del terremoto se difundió enseguida por todo el mundo | La noticia del terremoto no se difundió enseguida por todo el mundo | La noticia del terremoto va a difundirse enseguida por todo el mundo | ¡Que la noticia del terremoto se difunda enseguida por todo el mundo! | ¡Que la noticia del terremoto no se difunda enseguida por todo el mundo!
+pot: La noticia del terremoto puede difundirse enseguida por todo el mundo | La noticia del terremoto no puede difundirse enseguida por todo el mundo | La noticia del terremoto pudo difundirse enseguida por todo el mundo | La noticia del terremoto no pudo difundirse enseguida por todo el mundo
+pas: Me afecta la rápida difusión de la noticia del terremoto por todo el mundo | No me afecta la rápida difusión de la noticia del terremoto por todo el mundo | Me afectó la rápida difusión de la noticia del terremoto por todo el mundo | No me afectó la rápida difusión de la noticia del terremoto por todo el mundo
+cau: Hago que la noticia del terremoto se difunda enseguida por todo el mundo | No hago que la noticia del terremoto se difunda enseguida por todo el mundo | Hice que la noticia del terremoto se difundiera enseguida por todo el mundo | No hice que la noticia del terremoto se difundiera enseguida por todo el mundo | Voy a hacer que la noticia del terremoto se difunda enseguida por todo el mundo | ¡Haz que la noticia del terremoto se difunda enseguida por todo el mundo! | ¡No hagas que la noticia del terremoto se difunda enseguida por todo el mundo!
+cp: La noticia del terremoto se ve obligada a difundirse enseguida por todo el mundo | La noticia del terremoto no se ve obligada a difundirse enseguida por todo el mundo | La noticia del terremoto se vio obligada a difundirse enseguida por todo el mundo | La noticia del terremoto no se vio obligada a difundirse enseguida por todo el mundo
+tai: La noticia del terremoto quiere difundirse enseguida por todo el mundo | La noticia del terremoto no quiere difundirse enseguida por todo el mundo | La noticia del terremoto quería difundirse enseguida por todo el mundo | La noticia del terremoto no quería difundirse enseguida por todo el mundo
+
+== 続く|つづく
+src: 雨が三日も
+plain: La lluvia dura tres días enteros | La lluvia no dura tres días enteros | La lluvia duró tres días enteros | La lluvia no duró tres días enteros | La lluvia va a durar tres días enteros | ¡Que la lluvia dure tres días enteros! | ¡Que la lluvia no dure tres días enteros!
+pot: La lluvia puede durar tres días enteros | La lluvia no puede durar tres días enteros | La lluvia pudo durar tres días enteros | La lluvia no pudo durar tres días enteros
+pas: Me toca aguantar tres días seguidos de lluvia | No me toca aguantar tres días seguidos de lluvia | Me tocó aguantar tres días seguidos de lluvia | No me tocó aguantar tres días seguidos de lluvia
+cau: Hago que la lluvia dure tres días enteros | No hago que la lluvia dure tres días enteros | Hice que la lluvia durara tres días enteros | No hice que la lluvia durara tres días enteros | Voy a hacer que la lluvia dure tres días enteros | ¡Haz que la lluvia dure tres días enteros! | ¡No hagas que la lluvia dure tres días enteros!
+cp: La lluvia se ve obligada a durar tres días enteros | La lluvia no se ve obligada a durar tres días enteros | La lluvia se vio obligada a durar tres días enteros | La lluvia no se vio obligada a durar tres días enteros
+tai: La lluvia quiere durar tres días enteros | La lluvia no quiere durar tres días enteros | La lluvia quería durar tres días enteros | La lluvia no quería durar tres días enteros
+
+== 積み上げる|つみあげる
+src: 机の上に本が
+plain: Apilo libros encima de la mesa | No apilo libros encima de la mesa | Apilé libros encima de la mesa | No apilé libros encima de la mesa | Voy a apilar libros encima de la mesa | ¡Apila libros encima de la mesa! | ¡No apiles libros encima de la mesa!
+pot: Puedo apilar libros encima de la mesa | No puedo apilar libros encima de la mesa | Pude apilar libros encima de la mesa | No pude apilar libros encima de la mesa
+pas: Los libros son apilados encima de la mesa | Los libros no son apilados encima de la mesa | Los libros fueron apilados encima de la mesa | Los libros no fueron apilados encima de la mesa
+cau: Le hago apilar libros encima de la mesa | No le hago apilar libros encima de la mesa | Le hice apilar libros encima de la mesa | No le hice apilar libros encima de la mesa | Voy a hacerle apilar libros encima de la mesa | ¡Hazle apilar libros encima de la mesa! | ¡No le hagas apilar libros encima de la mesa!
+cp: Me obligan a apilar libros encima de la mesa | No me obligan a apilar libros encima de la mesa | Me obligaron a apilar libros encima de la mesa | No me obligaron a apilar libros encima de la mesa
+tai: Quiero apilar libros encima de la mesa | No quiero apilar libros encima de la mesa | Quería apilar libros encima de la mesa | No quería apilar libros encima de la mesa
+
+== 手に入れる|てにいれる
+src: やっと欲しかったカメラを
+plain: Al fin, consigo la cámara que tanto quería | Al fin, no consigo la cámara que tanto quería | Al fin, conseguí la cámara que tanto quería | Al fin, no conseguí la cámara que tanto quería | Al fin, voy a conseguir la cámara que tanto quería | ¡Al fin, consigue la cámara que tanto quería! | ¡Al fin, no consigas la cámara que tanto quería!
+pot: Al fin, puedo conseguir la cámara que tanto quería | Al fin, no puedo conseguir la cámara que tanto quería | Al fin, pude conseguir la cámara que tanto quería | Al fin, no pude conseguir la cámara que tanto quería
+pas: Al fin, se consigue la cámara que tanto quería | Al fin, no se consigue la cámara que tanto quería | Al fin, se consiguió la cámara que tanto quería | Al fin, no se consiguió la cámara que tanto quería
+cau: Al fin, le hago conseguir la cámara que tanto quería | Al fin, no le hago conseguir la cámara que tanto quería | Al fin, le hice conseguir la cámara que tanto quería | Al fin, no le hice conseguir la cámara que tanto quería | Al fin, voy a hacerle conseguir la cámara que tanto quería | ¡Al fin, hazle conseguir la cámara que tanto quería! | ¡Al fin, no le hagas conseguir la cámara que tanto quería!
+cp: Al fin, me obligan a conseguir la cámara que tanto quería | Al fin, no me obligan a conseguir la cámara que tanto quería | Al fin, me obligaron a conseguir la cámara que tanto quería | Al fin, no me obligaron a conseguir la cámara que tanto quería
+tai: Al fin, quiero conseguir la cámara que tanto quería | Al fin, no quiero conseguir la cámara que tanto quería | Al fin, quería conseguir la cámara que tanto quería | Al fin, no quería conseguir la cámara que tanto quería
+
+== 手に入る|てにはいる
+src: このチケットはなかなか
+plain: Estas entradas se consiguen con bastante facilidad | Cuesta mucho conseguir estas entradas | Estas entradas se consiguieron con bastante facilidad | Costó mucho conseguir estas entradas | Voy a conseguir estas entradas con facilidad | ¡Consigue estas entradas con facilidad! | ¡No consigas estas entradas con facilidad!
+pot: Puedo conseguir estas entradas con facilidad | No puedo conseguir estas entradas con facilidad | Pude conseguir estas entradas con facilidad | No pude conseguir estas entradas con facilidad
+pas: Estas entradas se consiguen con facilidad | Estas entradas no se consiguen con facilidad | Estas entradas se consiguieron con facilidad | Estas entradas no se consiguieron con facilidad
+cau: Le hago conseguir estas entradas con facilidad | No le hago conseguir estas entradas con facilidad | Le hice conseguir estas entradas con facilidad | No le hice conseguir estas entradas con facilidad | Voy a hacerle conseguir estas entradas con facilidad | ¡Hazle conseguir estas entradas con facilidad! | ¡No le hagas conseguir estas entradas con facilidad!
+cp: Me obligan a conseguir estas entradas con facilidad | No me obligan a conseguir estas entradas con facilidad | Me obligaron a conseguir estas entradas con facilidad | No me obligaron a conseguir estas entradas con facilidad
+tai: Quiero conseguir estas entradas con facilidad | No quiero conseguir estas entradas con facilidad | Quería conseguir estas entradas con facilidad | No quería conseguir estas entradas con facilidad
+
+== 出かける|でかける
+src: 日曜日は家族と
+plain: Salgo con la familia el domingo | No salgo con la familia el domingo | Salí con la familia el domingo | No salí con la familia el domingo | Voy a salir con la familia el domingo | ¡Sal con la familia el domingo! | ¡No salgas con la familia el domingo!
+pot: Puedo salir con la familia el domingo | No puedo salir con la familia el domingo | Pude salir con la familia el domingo | No pude salir con la familia el domingo
+pas: Me quedo sin compañía porque salen en familia el domingo | No me quedo sin compañía porque salen en familia el domingo | Me quedé sin compañía porque salieron en familia el domingo | No me quedé sin compañía porque salieron en familia el domingo
+cau: Le hago salir con la familia el domingo | No le hago salir con la familia el domingo | Le hice salir con la familia el domingo | No le hice salir con la familia el domingo | Voy a hacerle salir con la familia el domingo | ¡Hazle salir con la familia el domingo! | ¡No le hagas salir con la familia el domingo!
+cp: Me obligan a salir con la familia el domingo | No me obligan a salir con la familia el domingo | Me obligaron a salir con la familia el domingo | No me obligaron a salir con la familia el domingo
+tai: Quiero salir con la familia el domingo | No quiero salir con la familia el domingo | Quería salir con la familia el domingo | No quería salir con la familia el domingo
+
+== 出来上がる|できあがる
+src: 料理が
+plain: La comida está lista | La comida no está lista | La comida estuvo lista | La comida no estuvo lista | La comida va a estar lista | ¡Que la comida esté lista! | ¡Que la comida no esté lista!
+pot: La comida puede estar lista | La comida no puede estar lista | La comida pudo estar lista | La comida no pudo estar lista
+pas: Me encuentro la comida ya preparada | No me encuentro la comida ya preparada | Me encontré la comida ya preparada | No me encontré la comida ya preparada
+cau: Hago que la comida esté lista | No hago que la comida esté lista | Hice que la comida estuviera lista | No hice que la comida estuviera lista | Voy a hacer que la comida esté lista | ¡Haz que la comida esté lista! | ¡No hagas que la comida esté lista!
+cp: La comida se ve obligada a estar lista | La comida no se ve obligada a estar lista | La comida se vio obligada a estar lista | La comida no se vio obligada a estar lista
+tai: La comida quiere estar lista | La comida no quiere estar lista | La comida quería estar lista | La comida no quería estar lista
+
+== 飛び出す|とびだす
+src: 猫が道に
+plain: El gato sale de golpe a la calle | El gato no sale de golpe a la calle | El gato salió de golpe a la calle | El gato no salió de golpe a la calle | El gato va a salir de golpe a la calle | ¡Que el gato salga de golpe a la calle! | ¡Que el gato no salga de golpe a la calle!
+pot: El gato puede salir de golpe a la calle | El gato no puede salir de golpe a la calle | El gato pudo salir de golpe a la calle | El gato no pudo salir de golpe a la calle
+pas: El gato se me cruza al salir de golpe a la calle | El gato no se me cruza al salir de golpe a la calle | El gato se me cruzó al salir de golpe a la calle | El gato no se me cruzó al salir de golpe a la calle
+cau: Hago que el gato salga de golpe a la calle | No hago que el gato salga de golpe a la calle | Hice que el gato saliera de golpe a la calle | No hice que el gato saliera de golpe a la calle | Voy a hacer que el gato salga de golpe a la calle | ¡Haz que el gato salga de golpe a la calle! | ¡No hagas que el gato salga de golpe a la calle!
+cp: El gato se ve obligado a salir de golpe a la calle | El gato no se ve obligado a salir de golpe a la calle | El gato se vio obligado a salir de golpe a la calle | El gato no se vio obligado a salir de golpe a la calle
+tai: El gato quiere salir de golpe a la calle | El gato no quiere salir de golpe a la calle | El gato quería salir de golpe a la calle | El gato no quería salir de golpe a la calle
+
+== 灯る|ともる
+src: 夕方になると、町に明かりが
+plain: Al atardecer, las luces del pueblo se encienden | Al atardecer, las luces del pueblo no se encienden | Al atardecer, las luces del pueblo se encendieron | Al atardecer, las luces del pueblo no se encendieron | Al atardecer, las luces del pueblo van a encenderse | ¡Al atardecer, que las luces del pueblo se enciendan! | ¡Al atardecer, que las luces del pueblo no se enciendan!
+pot: Al atardecer, las luces del pueblo pueden encenderse | Al atardecer, las luces del pueblo no pueden encenderse | Al atardecer, las luces del pueblo pudieron encenderse | Al atardecer, las luces del pueblo no pudieron encenderse
+pas: Al atardecer, me sorprende que se enciendan las luces del pueblo | Al atardecer, no me sorprende que se enciendan las luces del pueblo | Al atardecer, me sorprendió que se encendieran las luces del pueblo | Al atardecer, no me sorprendió que se encendieran las luces del pueblo
+cau: Al atardecer, hago que las luces del pueblo se enciendan | Al atardecer, no hago que las luces del pueblo se enciendan | Al atardecer, hice que las luces del pueblo se encendieran | Al atardecer, no hice que las luces del pueblo se encendieran | Al atardecer, voy a hacer que las luces del pueblo se enciendan | ¡Al atardecer, haz que las luces del pueblo se enciendan! | ¡Al atardecer, no hagas que las luces del pueblo se enciendan!
+cp: Al atardecer, las luces del pueblo se ven obligadas a encenderse | Al atardecer, las luces del pueblo no se ven obligadas a encenderse | Al atardecer, las luces del pueblo se vieron obligadas a encenderse | Al atardecer, las luces del pueblo no se vieron obligadas a encenderse
+tai: Al atardecer, las luces del pueblo quieren encenderse | Al atardecer, las luces del pueblo no quieren encenderse | Al atardecer, las luces del pueblo querían encenderse | Al atardecer, las luces del pueblo no querían encenderse
+
+== 捕る|とる
+src: 子供の頃、よく川で魚を
+plain: De niño, suelo pescar en el río | De niño, no suelo pescar en el río | De niño, pescaba a menudo en el río | De niño, no pescaba a menudo en el río | De niño, voy a pescar a menudo en el río | ¡Pesca a menudo en el río mientras seas niño! | ¡No pesques a menudo en el río mientras seas niño!
+pot: De niño, puedo pescar a menudo en el río | De niño, no puedo pescar a menudo en el río | De niño, pude pescar a menudo en el río | De niño, no pude pescar a menudo en el río
+pas: De niño, se pescan peces a menudo en el río | De niño, no se pescan peces a menudo en el río | De niño, se pescaban peces a menudo en el río | De niño, no se pescaban peces a menudo en el río
+cau: De niño, le hago pescar a menudo en el río | De niño, no le hago pescar a menudo en el río | De niño, le hice pescar a menudo en el río | De niño, no le hice pescar a menudo en el río | De niño, voy a hacerle pescar a menudo en el río | ¡De niño, hazle pescar a menudo en el río! | ¡De niño, no le hagas pescar a menudo en el río!
+cp: De niño, me obligan a pescar a menudo en el río | De niño, no me obligan a pescar a menudo en el río | De niño, me obligaron a pescar a menudo en el río | De niño, no me obligaron a pescar a menudo en el río
+tai: De niño, quiero pescar a menudo en el río | De niño, no quiero pescar a menudo en el río | De niño, quería pescar a menudo en el río | De niño, no quería pescar a menudo en el río
+
+== 流す|ながす
+src: トイレの水を
+plain: Tiro de la cadena del váter | No tiro de la cadena del váter | Tiré de la cadena del váter | No tiré de la cadena del váter | Voy a tirar de la cadena del váter | ¡Tira de la cadena del váter! | ¡No tires de la cadena del váter!
+pot: Puedo tirar de la cadena del váter | No puedo tirar de la cadena del váter | Pude tirar de la cadena del váter | No pude tirar de la cadena del váter
+pas: Se tira de la cadena del váter | No se tira de la cadena del váter | Se tiró de la cadena del váter | No se tiró de la cadena del váter
+cau: Le hago tirar de la cadena del váter | No le hago tirar de la cadena del váter | Le hice tirar de la cadena del váter | No le hice tirar de la cadena del váter | Voy a hacerle tirar de la cadena del váter | ¡Hazle tirar de la cadena del váter! | ¡No le hagas tirar de la cadena del váter!
+cp: Me obligan a tirar de la cadena del váter | No me obligan a tirar de la cadena del váter | Me obligaron a tirar de la cadena del váter | No me obligaron a tirar de la cadena del váter
+tai: Quiero tirar de la cadena del váter | No quiero tirar de la cadena del váter | Quería tirar de la cadena del váter | No quería tirar de la cadena del váter
+
+== 名乗る|なのる
+src: 電話では、まず名前を
+plain: Al teléfono, digo primero mi nombre | Al teléfono, no digo primero mi nombre | Al teléfono, dije primero mi nombre | Al teléfono, no dije primero mi nombre | Al teléfono, voy a decir primero mi nombre | ¡Al teléfono, di primero tu nombre! | ¡Al teléfono, no digas primero tu nombre!
+pot: Al teléfono, puedo decir primero mi nombre | Al teléfono, no puedo decir primero mi nombre | Al teléfono, pude decir primero mi nombre | Al teléfono, no pude decir primero mi nombre
+pas: Al teléfono, la otra persona me dice primero su nombre | Al teléfono, la otra persona no me dice primero su nombre | Al teléfono, la otra persona me dijo primero su nombre | Al teléfono, la otra persona no me dijo primero su nombre
+cau: Al teléfono, le hago decir primero su nombre | Al teléfono, no le hago decir primero su nombre | Al teléfono, le hice decir primero su nombre | Al teléfono, no le hice decir primero su nombre | Al teléfono, voy a hacerle decir primero su nombre | ¡Al teléfono, hazle decir primero su nombre! | ¡Al teléfono, no le hagas decir primero su nombre!
+cp: Al teléfono, me obligan a decir primero mi nombre | Al teléfono, no me obligan a decir primero mi nombre | Al teléfono, me obligaron a decir primero mi nombre | Al teléfono, no me obligaron a decir primero mi nombre
+tai: Al teléfono, quiero decir primero mi nombre | Al teléfono, no quiero decir primero mi nombre | Al teléfono, quería decir primero mi nombre | Al teléfono, no quería decir primero mi nombre
+
+== 鳴る|なる
+src: 起きたとたん、電話が
+plain: Justo al levantarme, el teléfono suena | Justo al levantarme, el teléfono no suena | Justo al levantarme, el teléfono sonó | Justo al levantarme, el teléfono no sonó | Justo al levantarme, el teléfono va a sonar | ¡Justo al levantarme, que el teléfono suene! | ¡Justo al levantarme, que el teléfono no suene!
+pot: Justo al levantarme, el teléfono puede sonar | Justo al levantarme, el teléfono no puede sonar | Justo al levantarme, el teléfono pudo sonar | Justo al levantarme, el teléfono no pudo sonar
+pas: Justo al levantarme, me suena el teléfono | Justo al levantarme, no me suena el teléfono | Justo al levantarme, me sonó el teléfono | Justo al levantarme, no me sonó el teléfono
+cau: Justo al levantarme, hago que el teléfono suene | Justo al levantarme, no hago que el teléfono suene | Justo al levantarme, hice que el teléfono sonara | Justo al levantarme, no hice que el teléfono sonara | Justo al levantarme, voy a hacer que el teléfono suene | ¡Justo al levantarme, haz que el teléfono suene! | ¡Justo al levantarme, no hagas que el teléfono suene!
+cp: Justo al levantarme, el teléfono se ve obligado a sonar | Justo al levantarme, el teléfono no se ve obligado a sonar | Justo al levantarme, el teléfono se vio obligado a sonar | Justo al levantarme, el teléfono no se vio obligado a sonar
+tai: Justo al levantarme, el teléfono quiere sonar | Justo al levantarme, el teléfono no quiere sonar | Justo al levantarme, el teléfono quería sonar | Justo al levantarme, el teléfono no quería sonar
+
+== 握る|にぎる
+src: 子どもの手をしっかり
+plain: Agarro con fuerza la mano del niño | No agarro con fuerza la mano del niño | Agarré con fuerza la mano del niño | No agarré con fuerza la mano del niño | Voy a agarrar con fuerza la mano del niño | ¡Agarra con fuerza la mano del niño! | ¡No agarres con fuerza la mano del niño!
+pot: Puedo agarrar con fuerza la mano del niño | No puedo agarrar con fuerza la mano del niño | Pude agarrar con fuerza la mano del niño | No pude agarrar con fuerza la mano del niño
+pas: Al niño le agarran la mano con fuerza | Al niño no le agarran la mano con fuerza | Al niño le agarraron la mano con fuerza | Al niño no le agarraron la mano con fuerza
+cau: Le hago agarrar con fuerza la mano del niño | No le hago agarrar con fuerza la mano del niño | Le hice agarrar con fuerza la mano del niño | No le hice agarrar con fuerza la mano del niño | Voy a hacerle agarrar con fuerza la mano del niño | ¡Hazle agarrar con fuerza la mano del niño! | ¡No le hagas agarrar con fuerza la mano del niño!
+cp: Me obligan a agarrar con fuerza la mano del niño | No me obligan a agarrar con fuerza la mano del niño | Me obligaron a agarrar con fuerza la mano del niño | No me obligaron a agarrar con fuerza la mano del niño
+tai: Quiero agarrar con fuerza la mano del niño | No quiero agarrar con fuerza la mano del niño | Quería agarrar con fuerza la mano del niño | No quería agarrar con fuerza la mano del niño
+
+== 抜く|ぬく
+src: 歯医者で歯を
+plain: En la clínica dental, saco una muela | En la clínica dental, no saco una muela | En la clínica dental, saqué una muela | En la clínica dental, no saqué una muela | En la clínica dental, voy a sacar una muela | ¡En la clínica dental, saca una muela! | ¡En la clínica dental, no saques una muela!
+pot: En la clínica dental, puedo sacar una muela | En la clínica dental, no puedo sacar una muela | En la clínica dental, pude sacar una muela | En la clínica dental, no pude sacar una muela
+pas: En la clínica dental, me sacan una muela | En la clínica dental, no me sacan una muela | En la clínica dental, me sacaron una muela | En la clínica dental, no me sacaron una muela
+cau: En la clínica dental, le hago sacar una muela | En la clínica dental, no le hago sacar una muela | En la clínica dental, le hice sacar una muela | En la clínica dental, no le hice sacar una muela | En la clínica dental, voy a hacerle sacar una muela | ¡En la clínica dental, hazle sacar una muela! | ¡En la clínica dental, no le hagas sacar una muela!
+cp: En la clínica dental, me obligan a sacar una muela | En la clínica dental, no me obligan a sacar una muela | En la clínica dental, me obligaron a sacar una muela | En la clínica dental, no me obligaron a sacar una muela
+tai: En la clínica dental, quiero sacar una muela | En la clínica dental, no quiero sacar una muela | En la clínica dental, quería sacar una muela | En la clínica dental, no quería sacar una muela
+
+== 眠る|ねむる
+src: コーヒーを飲みすぎて、
+plain: Tras tomar demasiado café, duermo | Tras tomar demasiado café, no duermo | Tras tomar demasiado café, dormí | Tras tomar demasiado café, no dormí | Tras tomar demasiado café, voy a dormir | ¡Tras tomar demasiado café, duerme! | ¡Tras tomar demasiado café, no duermas!
+pot: Tras tomar demasiado café, puedo dormir | Tras tomar demasiado café, no puedo dormir | Tras tomar demasiado café, pude dormir | Tras tomar demasiado café, no pude dormir
+pas: Tras tomar demasiado café, veo que la otra persona se duerme | Tras tomar demasiado café, no veo que la otra persona se duerme | Tras tomar demasiado café, vi que la otra persona se durmió | Tras tomar demasiado café, no vi que la otra persona se durmió
+cau: Tras tomar demasiado café, le hago dormir | Tras tomar demasiado café, no le hago dormir | Tras tomar demasiado café, le hice dormir | Tras tomar demasiado café, no le hice dormir | Tras tomar demasiado café, voy a hacerle dormir | ¡Tras tomar demasiado café, hazle dormir! | ¡Tras tomar demasiado café, no le hagas dormir!
+cp: Tras tomar demasiado café, me obligan a dormir | Tras tomar demasiado café, no me obligan a dormir | Tras tomar demasiado café, me obligaron a dormir | Tras tomar demasiado café, no me obligaron a dormir
+tai: Tras tomar demasiado café, quiero dormir | Tras tomar demasiado café, no quiero dormir | Tras tomar demasiado café, quería dormir | Tras tomar demasiado café, no quería dormir
+
+== 述べる|のべる
+src: 会議で自分の意見を
+plain: Expongo mi opinión en la reunión | No expongo mi opinión en la reunión | Expuse mi opinión en la reunión | No expuse mi opinión en la reunión | Voy a exponer mi opinión en la reunión | ¡Expón tu opinión en la reunión! | ¡No expongas tu opinión en la reunión!
+pot: Puedo exponer mi opinión en la reunión | No puedo exponer mi opinión en la reunión | Pude exponer mi opinión en la reunión | No pude exponer mi opinión en la reunión
+pas: Se expone una opinión personal en la reunión | No se expone una opinión personal en la reunión | Se expuso una opinión personal en la reunión | No se expuso una opinión personal en la reunión
+cau: Le hago exponer su opinión en la reunión | No le hago exponer su opinión en la reunión | Le hice exponer su opinión en la reunión | No le hice exponer su opinión en la reunión | Voy a hacerle exponer su opinión en la reunión | ¡Hazle exponer su opinión en la reunión! | ¡No le hagas exponer su opinión en la reunión!
+cp: Me obligan a exponer mi opinión en la reunión | No me obligan a exponer mi opinión en la reunión | Me obligaron a exponer mi opinión en la reunión | No me obligaron a exponer mi opinión en la reunión
+tai: Quiero exponer mi opinión en la reunión | No quiero exponer mi opinión en la reunión | Quería exponer mi opinión en la reunión | No quería exponer mi opinión en la reunión
+
+== 測る|はかる
+src: 毎朝体重を
+plain: Me peso todas las mañanas | No me peso todas las mañanas | Me pesé todas las mañanas | No me pesé todas las mañanas | Voy a pesarme todas las mañanas | ¡Pésate todas las mañanas! | ¡No te peses todas las mañanas!
+pot: Puedo pesarme todas las mañanas | No puedo pesarme todas las mañanas | Pude pesarme todas las mañanas | No pude pesarme todas las mañanas
+pas: Me pesan todas las mañanas | No me pesan todas las mañanas | Me pesaron todas las mañanas | No me pesaron todas las mañanas
+cau: Le hago pesarse todas las mañanas | No le hago pesarse todas las mañanas | Le hice pesarse todas las mañanas | No le hice pesarse todas las mañanas | Voy a hacerle pesarse todas las mañanas | ¡Hazle pesarse todas las mañanas! | ¡No le hagas pesarse todas las mañanas!
+cp: Me obligan a pesarme todas las mañanas | No me obligan a pesarme todas las mañanas | Me obligaron a pesarme todas las mañanas | No me obligaron a pesarme todas las mañanas
+tai: Quiero pesarme todas las mañanas | No quiero pesarme todas las mañanas | Quería pesarme todas las mañanas | No quería pesarme todas las mañanas
+
+== 話しかける|はなしかける
+src: 駅で知らない人に
+plain: En la estación, dirijo la palabra a un desconocido | En la estación, no dirijo la palabra a un desconocido | En la estación, dirigí la palabra a un desconocido | En la estación, no dirigí la palabra a un desconocido | En la estación, voy a dirigir la palabra a un desconocido | ¡En la estación, dirige la palabra a un desconocido! | ¡En la estación, no dirijas la palabra a un desconocido!
+pot: En la estación, puedo dirigir la palabra a un desconocido | En la estación, no puedo dirigir la palabra a un desconocido | En la estación, pude dirigir la palabra a un desconocido | En la estación, no pude dirigir la palabra a un desconocido
+pas: En la estación, un desconocido me dirige la palabra | En la estación, un desconocido no me dirige la palabra | En la estación, un desconocido me dirigió la palabra | En la estación, un desconocido no me dirigió la palabra
+cau: En la estación, hago que un desconocido tome la palabra | En la estación, no hago que un desconocido tome la palabra | En la estación, hice que un desconocido tomara la palabra | En la estación, no hice que un desconocido tomara la palabra | En la estación, voy a hacer que un desconocido tome la palabra | ¡En la estación, haz que un desconocido tome la palabra! | ¡En la estación, no hagas que un desconocido tome la palabra!
+cp: En la estación, un desconocido me obliga a dirigirle la palabra | En la estación, un desconocido no me obliga a dirigirle la palabra | En la estación, un desconocido me obligó a dirigirle la palabra | En la estación, un desconocido no me obligó a dirigirle la palabra
+tai: En la estación, quiero dirigir la palabra a un desconocido | En la estación, no quiero dirigir la palabra a un desconocido | En la estación, quería dirigir la palabra a un desconocido | En la estación, no quería dirigir la palabra a un desconocido
+
+== 反省する|はんせいする
+src: 自分の行動を
+plain: Reflexiono sobre mi comportamiento | No reflexiono sobre mi comportamiento | Reflexioné sobre mi comportamiento | No reflexioné sobre mi comportamiento | Voy a reflexionar sobre mi comportamiento | ¡Reflexiona sobre tu comportamiento! | ¡No reflexiones sobre tu comportamiento!
+pot: Puedo reflexionar sobre mi comportamiento | No puedo reflexionar sobre mi comportamiento | Pude reflexionar sobre mi comportamiento | No pude reflexionar sobre mi comportamiento
+pas: Se reflexiona sobre el propio comportamiento | No se reflexiona sobre el propio comportamiento | Se reflexionó sobre el propio comportamiento | No se reflexionó sobre el propio comportamiento
+cau: Le hago reflexionar sobre su comportamiento | No le hago reflexionar sobre su comportamiento | Le hice reflexionar sobre su comportamiento | No le hice reflexionar sobre su comportamiento | Voy a hacerle reflexionar sobre su comportamiento | ¡Hazle reflexionar sobre su comportamiento! | ¡No le hagas reflexionar sobre su comportamiento!
+cp: Me obligan a reflexionar sobre mi comportamiento | No me obligan a reflexionar sobre mi comportamiento | Me obligaron a reflexionar sobre mi comportamiento | No me obligaron a reflexionar sobre mi comportamiento
+tai: Quiero reflexionar sobre mi comportamiento | No quiero reflexionar sobre mi comportamiento | Quería reflexionar sobre mi comportamiento | No quería reflexionar sobre mi comportamiento
+
+== 判断する|はんだんする
+src: 自分で
+plain: Decido por mi cuenta | No decido por mi cuenta | Decidí por mi cuenta | No decidí por mi cuenta | Voy a decidir por mi cuenta | ¡Decide por tu cuenta! | ¡No decidas por tu cuenta!
+pot: Puedo decidir por mi cuenta | No puedo decidir por mi cuenta | Pude decidir por mi cuenta | No pude decidir por mi cuenta
+pas: Se decide por cuenta propia | No se decide por cuenta propia | Se decidió por cuenta propia | No se decidió por cuenta propia
+cau: Le hago decidir por su cuenta | No le hago decidir por su cuenta | Le hice decidir por su cuenta | No le hice decidir por su cuenta | Voy a hacerle decidir por su cuenta | ¡Hazle decidir por su cuenta! | ¡No le hagas decidir por su cuenta!
+cp: Me obligan a decidir por mi cuenta | No me obligan a decidir por mi cuenta | Me obligaron a decidir por mi cuenta | No me obligaron a decidir por mi cuenta
+tai: Quiero decidir por mi cuenta | No quiero decidir por mi cuenta | Quería decidir por mi cuenta | No quería decidir por mi cuenta
+
+== 引っ張る|ひっぱる
+src: 子どもが母親の手を
+plain: El niño tira de la mano de su madre | El niño no tira de la mano de su madre | El niño tiró de la mano de su madre | El niño no tiró de la mano de su madre | El niño va a tirar de la mano de su madre | ¡Que el niño tire de la mano de su madre! | ¡Que el niño no tire de la mano de su madre!
+pot: El niño puede tirar de la mano de su madre | El niño no puede tirar de la mano de su madre | El niño pudo tirar de la mano de su madre | El niño no pudo tirar de la mano de su madre
+pas: La madre siente que el niño le tira de la mano | La madre no siente que el niño le tira de la mano | La madre sintió que el niño le tiraba de la mano | La madre no sintió que el niño le tiraba de la mano
+cau: Hago que el niño tire de la mano de su madre | No hago que el niño tire de la mano de su madre | Hice que el niño tirara de la mano de su madre | No hice que el niño tirara de la mano de su madre | Voy a hacer que el niño tire de la mano de su madre | ¡Haz que el niño tire de la mano de su madre! | ¡No hagas que el niño tire de la mano de su madre!
+cp: El niño se ve obligado a tirar de la mano de su madre | El niño no se ve obligado a tirar de la mano de su madre | El niño se vio obligado a tirar de la mano de su madre | El niño no se vio obligado a tirar de la mano de su madre
+tai: El niño quiere tirar de la mano de su madre | El niño no quiere tirar de la mano de su madre | El niño quería tirar de la mano de su madre | El niño no quería tirar de la mano de su madre
+
+== 広げる|ひろげる
+src: テーブルの上に地図を
+plain: Despliego el mapa sobre la mesa | No despliego el mapa sobre la mesa | Desplegué el mapa sobre la mesa | No desplegué el mapa sobre la mesa | Voy a desplegar el mapa sobre la mesa | ¡Despliega el mapa sobre la mesa! | ¡No despliegues el mapa sobre la mesa!
+pot: Puedo desplegar el mapa sobre la mesa | No puedo desplegar el mapa sobre la mesa | Pude desplegar el mapa sobre la mesa | No pude desplegar el mapa sobre la mesa
+pas: El mapa se despliega sobre la mesa | El mapa no se despliega sobre la mesa | El mapa se desplegó sobre la mesa | El mapa no se desplegó sobre la mesa
+cau: Le hago desplegar el mapa sobre la mesa | No le hago desplegar el mapa sobre la mesa | Le hice desplegar el mapa sobre la mesa | No le hice desplegar el mapa sobre la mesa | Voy a hacerle desplegar el mapa sobre la mesa | ¡Hazle desplegar el mapa sobre la mesa! | ¡No le hagas desplegar el mapa sobre la mesa!
+cp: Me obligan a desplegar el mapa sobre la mesa | No me obligan a desplegar el mapa sobre la mesa | Me obligaron a desplegar el mapa sobre la mesa | No me obligaron a desplegar el mapa sobre la mesa
+tai: Quiero desplegar el mapa sobre la mesa | No quiero desplegar el mapa sobre la mesa | Quería desplegar el mapa sobre la mesa | No quería desplegar el mapa sobre la mesa
+
+== 広める|ひろめる
+src: 日本の文化を世界に
+plain: Difundo la cultura japonesa por todo el mundo | No difundo la cultura japonesa por todo el mundo | Difundí la cultura japonesa por todo el mundo | No difundí la cultura japonesa por todo el mundo | Voy a difundir la cultura japonesa por todo el mundo | ¡Difunde la cultura japonesa por todo el mundo! | ¡No difundas la cultura japonesa por todo el mundo!
+pot: Puedo difundir la cultura japonesa por todo el mundo | No puedo difundir la cultura japonesa por todo el mundo | Pude difundir la cultura japonesa por todo el mundo | No pude difundir la cultura japonesa por todo el mundo
+pas: La cultura japonesa se difunde por todo el mundo | La cultura japonesa no se difunde por todo el mundo | La cultura japonesa se difundió por todo el mundo | La cultura japonesa no se difundió por todo el mundo
+cau: Le hago difundir la cultura japonesa por todo el mundo | No le hago difundir la cultura japonesa por todo el mundo | Le hice difundir la cultura japonesa por todo el mundo | No le hice difundir la cultura japonesa por todo el mundo | Voy a hacerle difundir la cultura japonesa por todo el mundo | ¡Hazle difundir la cultura japonesa por todo el mundo! | ¡No le hagas difundir la cultura japonesa por todo el mundo!
+cp: Me obligan a difundir la cultura japonesa por todo el mundo | No me obligan a difundir la cultura japonesa por todo el mundo | Me obligaron a difundir la cultura japonesa por todo el mundo | No me obligaron a difundir la cultura japonesa por todo el mundo
+tai: Quiero difundir la cultura japonesa por todo el mundo | No quiero difundir la cultura japonesa por todo el mundo | Quería difundir la cultura japonesa por todo el mundo | No quería difundir la cultura japonesa por todo el mundo
+
+== 膨らませる|ふくらませる
+src: 子どもたちが風船を
+plain: Los niños inflan globos | Los niños no inflan globos | Los niños inflaron globos | Los niños no inflaron globos | Los niños van a inflar globos | ¡Que los niños inflen globos! | ¡Que los niños no inflen globos!
+pot: Los niños pueden inflar globos | Los niños no pueden inflar globos | Los niños pudieron inflar globos | Los niños no pudieron inflar globos
+pas: Los globos son inflados por los niños | Los globos no son inflados por los niños | Los globos fueron inflados por los niños | Los globos no fueron inflados por los niños
+cau: Hago que los niños inflen globos | No hago que los niños inflen globos | Hice que los niños inflaran globos | No hice que los niños inflaran globos | Voy a hacer que los niños inflen globos | ¡Haz que los niños inflen globos! | ¡No hagas que los niños inflen globos!
+cp: Los niños se ven obligados a inflar globos | Los niños no se ven obligados a inflar globos | Los niños se vieron obligados a inflar globos | Los niños no se vieron obligados a inflar globos
+tai: Los niños quieren inflar globos | Los niños no quieren inflar globos | Los niños querían inflar globos | Los niños no querían inflar globos
+
+== 欲しがる|ほしがる
+src: 子どもがおもちゃを
+plain: El niño muestra ganas de tener el juguete | El niño no muestra ganas de tener el juguete | El niño mostró ganas de tener el juguete | El niño no mostró ganas de tener el juguete | El niño va a mostrar ganas de tener el juguete | ¡Que el niño muestre ganas de tener el juguete! | ¡Que el niño no muestre ganas de tener el juguete!
+pot: El niño puede mostrar ganas de tener el juguete | El niño no puede mostrar ganas de tener el juguete | El niño pudo mostrar ganas de tener el juguete | El niño no pudo mostrar ganas de tener el juguete
+pas: El niño me reclama el juguete | El niño no me reclama el juguete | El niño me reclamó el juguete | El niño no me reclamó el juguete
+cau: Hago que el niño muestre ganas de tener el juguete | No hago que el niño muestre ganas de tener el juguete | Hice que el niño mostrara ganas de tener el juguete | No hice que el niño mostrara ganas de tener el juguete | Voy a hacer que el niño muestre ganas de tener el juguete | ¡Haz que el niño muestre ganas de tener el juguete! | ¡No hagas que el niño muestre ganas de tener el juguete!
+cp: El niño se ve obligado a mostrar ganas de tener el juguete | El niño no se ve obligado a mostrar ganas de tener el juguete | El niño se vio obligado a mostrar ganas de tener el juguete | El niño no se vio obligado a mostrar ganas de tener el juguete
+tai: El niño quiere mostrar ganas de tener el juguete | El niño no quiere mostrar ganas de tener el juguete | El niño quería mostrar ganas de tener el juguete | El niño no quería mostrar ganas de tener el juguete
+
+== ほっとする|ほっとする
+src: 試験に合格して、
+plain: Tras aprobar el examen, siento alivio | Tras aprobar el examen, no siento alivio | Tras aprobar el examen, sentí alivio | Tras aprobar el examen, no sentí alivio | Tras aprobar el examen, voy a sentir alivio | ¡Tras aprobar el examen, siente alivio! | ¡Tras aprobar el examen, no sientas alivio!
+pot: Tras aprobar el examen, puedo sentir alivio | Tras aprobar el examen, no puedo sentir alivio | Tras aprobar el examen, pude sentir alivio | Tras aprobar el examen, no pude sentir alivio
+pas: Tras aprobar el examen, se nota el alivio de los demás | Tras aprobar el examen, no se nota el alivio de los demás | Tras aprobar el examen, se notó el alivio de los demás | Tras aprobar el examen, no se notó el alivio de los demás
+cau: Tras aprobar el examen, le hago sentir alivio | Tras aprobar el examen, no le hago sentir alivio | Tras aprobar el examen, le hice sentir alivio | Tras aprobar el examen, no le hice sentir alivio | Tras aprobar el examen, voy a hacerle sentir alivio | ¡Tras aprobar el examen, hazle sentir alivio! | ¡Tras aprobar el examen, no le hagas sentir alivio!
+cp: Tras aprobar el examen, me obligan a sentir alivio | Tras aprobar el examen, no me obligan a sentir alivio | Tras aprobar el examen, me obligaron a sentir alivio | Tras aprobar el examen, no me obligaron a sentir alivio
+tai: Tras aprobar el examen, quiero sentir alivio | Tras aprobar el examen, no quiero sentir alivio | Tras aprobar el examen, quería sentir alivio | Tras aprobar el examen, no quería sentir alivio
+
+== 募集する|ぼしゅうする
+src: この店ではアルバイトを
+plain: En esta tienda, busco personal a tiempo parcial | En esta tienda, no busco personal a tiempo parcial | En esta tienda, busqué personal a tiempo parcial | En esta tienda, no busqué personal a tiempo parcial | En esta tienda, voy a buscar personal a tiempo parcial | ¡En esta tienda, busca personal a tiempo parcial! | ¡En esta tienda, no busques personal a tiempo parcial!
+pot: En esta tienda, puedo buscar personal a tiempo parcial | En esta tienda, no puedo buscar personal a tiempo parcial | En esta tienda, pude buscar personal a tiempo parcial | En esta tienda, no pude buscar personal a tiempo parcial
+pas: En esta tienda, se busca personal a tiempo parcial | En esta tienda, no se busca personal a tiempo parcial | En esta tienda, se buscó personal a tiempo parcial | En esta tienda, no se buscó personal a tiempo parcial
+cau: En esta tienda, le hago buscar personal a tiempo parcial | En esta tienda, no le hago buscar personal a tiempo parcial | En esta tienda, le hice buscar personal a tiempo parcial | En esta tienda, no le hice buscar personal a tiempo parcial | En esta tienda, voy a hacerle buscar personal a tiempo parcial | ¡En esta tienda, hazle buscar personal a tiempo parcial! | ¡En esta tienda, no le hagas buscar personal a tiempo parcial!
+cp: En esta tienda, me obligan a buscar personal a tiempo parcial | En esta tienda, no me obligan a buscar personal a tiempo parcial | En esta tienda, me obligaron a buscar personal a tiempo parcial | En esta tienda, no me obligaron a buscar personal a tiempo parcial
+tai: En esta tienda, quiero buscar personal a tiempo parcial | En esta tienda, no quiero buscar personal a tiempo parcial | En esta tienda, quería buscar personal a tiempo parcial | En esta tienda, no quería buscar personal a tiempo parcial
+
+== まとめ上げる|まとめあげる
+src: ゼミの資料を一晩で
+plain: Preparo todo el material del seminario en una noche | No preparo todo el material del seminario en una noche | Preparé todo el material del seminario en una noche | No preparé todo el material del seminario en una noche | Voy a preparar todo el material del seminario en una noche | ¡Prepara todo el material del seminario en una noche! | ¡No prepares todo el material del seminario en una noche!
+pot: Puedo preparar todo el material del seminario en una noche | No puedo preparar todo el material del seminario en una noche | Pude preparar todo el material del seminario en una noche | No pude preparar todo el material del seminario en una noche
+pas: Todo el material del seminario se prepara en una noche | Todo el material del seminario no se prepara en una noche | Todo el material del seminario se preparó en una noche | Todo el material del seminario no se preparó en una noche
+cau: Le hago preparar todo el material del seminario en una noche | No le hago preparar todo el material del seminario en una noche | Le hice preparar todo el material del seminario en una noche | No le hice preparar todo el material del seminario en una noche | Voy a hacerle preparar todo el material del seminario en una noche | ¡Hazle preparar todo el material del seminario en una noche! | ¡No le hagas preparar todo el material del seminario en una noche!
+cp: Me obligan a preparar todo el material del seminario en una noche | No me obligan a preparar todo el material del seminario en una noche | Me obligaron a preparar todo el material del seminario en una noche | No me obligaron a preparar todo el material del seminario en una noche
+tai: Quiero preparar todo el material del seminario en una noche | No quiero preparar todo el material del seminario en una noche | Quería preparar todo el material del seminario en una noche | No quería preparar todo el material del seminario en una noche
+
+== 招く|まねく
+src: 友達を家に
+plain: Invito a unos amigos a casa | No invito a unos amigos a casa | Invité a unos amigos a casa | No invité a unos amigos a casa | Voy a invitar a unos amigos a casa | ¡Invita a unos amigos a casa! | ¡No invites a unos amigos a casa!
+pot: Puedo invitar a unos amigos a casa | No puedo invitar a unos amigos a casa | Pude invitar a unos amigos a casa | No pude invitar a unos amigos a casa
+pas: Invitan a mis amigos a casa | No invitan a mis amigos a casa | Invitaron a mis amigos a casa | No invitaron a mis amigos a casa
+cau: Le hago invitar a unos amigos a casa | No le hago invitar a unos amigos a casa | Le hice invitar a unos amigos a casa | No le hice invitar a unos amigos a casa | Voy a hacerle invitar a unos amigos a casa | ¡Hazle invitar a unos amigos a casa! | ¡No le hagas invitar a unos amigos a casa!
+cp: Me obligan a invitar a unos amigos a casa | No me obligan a invitar a unos amigos a casa | Me obligaron a invitar a unos amigos a casa | No me obligaron a invitar a unos amigos a casa
+tai: Quiero invitar a unos amigos a casa | No quiero invitar a unos amigos a casa | Quería invitar a unos amigos a casa | No quería invitar a unos amigos a casa
+
+== 真似をする|まねをする
+src: 子どもは親の
+plain: Los niños imitan a sus padres | Los niños no imitan a sus padres | Los niños imitaron a sus padres | Los niños no imitaron a sus padres | Los niños van a imitar a sus padres | ¡Que los niños imiten a sus padres! | ¡Que los niños no imiten a sus padres!
+pot: Los niños pueden imitar a sus padres | Los niños no pueden imitar a sus padres | Los niños pudieron imitar a sus padres | Los niños no pudieron imitar a sus padres
+pas: Los padres son imitados por sus hijos | Los padres no son imitados por sus hijos | Los padres fueron imitados por sus hijos | Los padres no fueron imitados por sus hijos
+cau: Hago que los niños imiten a sus padres | No hago que los niños imiten a sus padres | Hice que los niños imitaran a sus padres | No hice que los niños imitaran a sus padres | Voy a hacer que los niños imiten a sus padres | ¡Haz que los niños imiten a sus padres! | ¡No hagas que los niños imiten a sus padres!
+cp: Los niños se ven obligados a imitar a sus padres | Los niños no se ven obligados a imitar a sus padres | Los niños se vieron obligados a imitar a sus padres | Los niños no se vieron obligados a imitar a sus padres
+tai: Los niños quieren imitar a sus padres | Los niños no quieren imitar a sus padres | Los niños querían imitar a sus padres | Los niños no querían imitar a sus padres
+
+== 認める|みとめる
+src: 彼は自分の間違いを
+plain: Él reconoce su error | Él no reconoce su error | Él reconoció su error | Él no reconoció su error | Él va a reconocer su error | ¡Que él reconozca su error! | ¡Que él no reconozca su error!
+pot: Él puede reconocer su error | Él no puede reconocer su error | Él pudo reconocer su error | Él no pudo reconocer su error
+pas: Su error es reconocido por él | Su error no es reconocido por él | Su error fue reconocido por él | Su error no fue reconocido por él
+cau: Hago que él reconozca su error | No hago que él reconozca su error | Hice que él reconociera su error | No hice que él reconociera su error | Voy a hacer que él reconozca su error | ¡Haz que él reconozca su error! | ¡No hagas que él reconozca su error!
+cp: Él se ve obligado a reconocer su error | Él no se ve obligado a reconocer su error | Él se vio obligado a reconocer su error | Él no se vio obligado a reconocer su error
+tai: Él quiere reconocer su error | Él no quiere reconocer su error | Él quería reconocer su error | Él no quería reconocer su error
+
+== 実る|みのる
+src: 努力が
+plain: Mis esfuerzos dan fruto | Mis esfuerzos no dan fruto | Mis esfuerzos dieron fruto | Mis esfuerzos no dieron fruto | Mis esfuerzos van a dar fruto | ¡Que mis esfuerzos den fruto! | ¡Que mis esfuerzos no den fruto!
+pot: Mis esfuerzos pueden dar fruto | Mis esfuerzos no pueden dar fruto | Mis esfuerzos pudieron dar fruto | Mis esfuerzos no pudieron dar fruto
+pas: Veo cómo mis esfuerzos dan fruto | No veo cómo mis esfuerzos dan fruto | Vi cómo mis esfuerzos dieron fruto | No vi cómo mis esfuerzos dieron fruto
+cau: Hago que mis esfuerzos den fruto | No hago que mis esfuerzos den fruto | Hice que mis esfuerzos dieran fruto | No hice que mis esfuerzos dieran fruto | Voy a hacer que mis esfuerzos den fruto | ¡Haz que mis esfuerzos den fruto! | ¡No hagas que mis esfuerzos den fruto!
+cp: Mis esfuerzos se ven obligados a dar fruto | Mis esfuerzos no se ven obligados a dar fruto | Mis esfuerzos se vieron obligados a dar fruto | Mis esfuerzos no se vieron obligados a dar fruto
+tai: Mis esfuerzos quieren dar fruto | Mis esfuerzos no quieren dar fruto | Mis esfuerzos querían dar fruto | Mis esfuerzos no querían dar fruto
+
+== むく|むく
+src: 母がりんごを
+plain: Mi madre pela una manzana | Mi madre no pela una manzana | Mi madre peló una manzana | Mi madre no peló una manzana | Mi madre va a pelar una manzana | ¡Que mi madre pele una manzana! | ¡Que mi madre no pele una manzana!
+pot: Mi madre puede pelar una manzana | Mi madre no puede pelar una manzana | Mi madre pudo pelar una manzana | Mi madre no pudo pelar una manzana
+pas: Mi madre me pela una manzana | Mi madre no me pela una manzana | Mi madre me peló una manzana | Mi madre no me peló una manzana
+cau: Hago que mi madre pele una manzana | No hago que mi madre pele una manzana | Hice que mi madre pelara una manzana | No hice que mi madre pelara una manzana | Voy a hacer que mi madre pele una manzana | ¡Haz que mi madre pele una manzana! | ¡No hagas que mi madre pele una manzana!
+cp: Mi madre se ve obligada a pelar una manzana | Mi madre no se ve obligada a pelar una manzana | Mi madre se vio obligada a pelar una manzana | Mi madre no se vio obligada a pelar una manzana
+tai: Mi madre quiere pelar una manzana | Mi madre no quiere pelar una manzana | Mi madre quería pelar una manzana | Mi madre no quería pelar una manzana
+
+== 儲かる|もうかる
+src: この商売はよく
+plain: Este negocio da mucho dinero | Este negocio no da mucho dinero | Este negocio dio mucho dinero | Este negocio no dio mucho dinero | Este negocio va a dar mucho dinero | ¡Que este negocio dé mucho dinero! | ¡Que este negocio no dé mucho dinero!
+pot: Este negocio puede dar mucho dinero | Este negocio no puede dar mucho dinero | Este negocio pudo dar mucho dinero | Este negocio no pudo dar mucho dinero
+pas: Con este negocio se gana mucho dinero | Con este negocio no se gana mucho dinero | Con este negocio se ganó mucho dinero | Con este negocio no se ganó mucho dinero
+cau: Hago que este negocio dé mucho dinero | No hago que este negocio dé mucho dinero | Hice que este negocio diera mucho dinero | No hice que este negocio diera mucho dinero | Voy a hacer que este negocio dé mucho dinero | ¡Haz que este negocio dé mucho dinero! | ¡No hagas que este negocio dé mucho dinero!
+cp: Este negocio se ve obligado a dar mucho dinero | Este negocio no se ve obligado a dar mucho dinero | Este negocio se vio obligado a dar mucho dinero | Este negocio no se vio obligado a dar mucho dinero
+tai: Este negocio quiere dar mucho dinero | Este negocio no quiere dar mucho dinero | Este negocio quería dar mucho dinero | Este negocio no quería dar mucho dinero
+
+== 持ち上げる|もちあげる
+src: この箱は重くて、一人では
+plain: Dado lo que pesa esta caja, la levanto sin ayuda | Dado lo que pesa esta caja, no la levanto sin ayuda | Dado lo que pesa esta caja, la levanté sin ayuda | Dado lo que pesa esta caja, no la levanté sin ayuda | Dado lo que pesa esta caja, voy a levantarla sin ayuda | ¡Dado lo que pesa esta caja, levántala sin ayuda! | ¡Dado lo que pesa esta caja, no la levantes sin ayuda!
+pot: Dado lo que pesa esta caja, puedo levantarla sin ayuda | Dado lo que pesa esta caja, no puedo levantarla sin ayuda | Dado lo que pesa esta caja, pude levantarla sin ayuda | Dado lo que pesa esta caja, no pude levantarla sin ayuda
+pas: Dado lo que pesa esta caja, la levantan sin ayuda | Dado lo que pesa esta caja, no la levantan sin ayuda | Dado lo que pesa esta caja, la levantaron sin ayuda | Dado lo que pesa esta caja, no la levantaron sin ayuda
+cau: Dado lo que pesa esta caja, le hago levantarla sin ayuda | Dado lo que pesa esta caja, no le hago levantarla sin ayuda | Dado lo que pesa esta caja, le hice levantarla sin ayuda | Dado lo que pesa esta caja, no le hice levantarla sin ayuda | Dado lo que pesa esta caja, voy a hacerle levantarla sin ayuda | ¡Dado lo que pesa esta caja, hazle levantarla sin ayuda! | ¡Dado lo que pesa esta caja, no le hagas levantarla sin ayuda!
+cp: Dado lo que pesa esta caja, me obligan a levantarla sin ayuda | Dado lo que pesa esta caja, no me obligan a levantarla sin ayuda | Dado lo que pesa esta caja, me obligaron a levantarla sin ayuda | Dado lo que pesa esta caja, no me obligaron a levantarla sin ayuda
+tai: Dado lo que pesa esta caja, quiero levantarla sin ayuda | Dado lo que pesa esta caja, no quiero levantarla sin ayuda | Dado lo que pesa esta caja, quería levantarla sin ayuda | Dado lo que pesa esta caja, no quería levantarla sin ayuda
+
+== 盛り上がる|もりあがる
+src: パーティーはとても
+plain: La fiesta se anima mucho | La fiesta no se anima mucho | La fiesta se animó mucho | La fiesta no se animó mucho | La fiesta va a animarse mucho | ¡Que la fiesta se anime mucho! | ¡Que la fiesta no se anime mucho!
+pot: La fiesta puede animarse mucho | La fiesta no puede animarse mucho | La fiesta pudo animarse mucho | La fiesta no pudo animarse mucho
+pas: Veo cómo se anima la fiesta | No veo cómo se anima la fiesta | Vi cómo se animó la fiesta | No vi cómo se animó la fiesta
+cau: Hago que la fiesta se anime mucho | No hago que la fiesta se anime mucho | Hice que la fiesta se animara mucho | No hice que la fiesta se animara mucho | Voy a hacer que la fiesta se anime mucho | ¡Haz que la fiesta se anime mucho! | ¡No hagas que la fiesta se anime mucho!
+cp: La fiesta se ve obligada a animarse mucho | La fiesta no se ve obligada a animarse mucho | La fiesta se vio obligada a animarse mucho | La fiesta no se vio obligada a animarse mucho
+tai: La fiesta quiere animarse mucho | La fiesta no quiere animarse mucho | La fiesta quería animarse mucho | La fiesta no quería animarse mucho
+
+== 雇う|やとう
+src: 店は新しいアルバイトを二人
+plain: La tienda contrata a dos empleados nuevos a tiempo parcial | La tienda no contrata a dos empleados nuevos a tiempo parcial | La tienda contrató a dos empleados nuevos a tiempo parcial | La tienda no contrató a dos empleados nuevos a tiempo parcial | La tienda va a contratar a dos empleados nuevos a tiempo parcial | ¡Que la tienda contrate a dos empleados nuevos a tiempo parcial! | ¡Que la tienda no contrate a dos empleados nuevos a tiempo parcial!
+pot: La tienda puede contratar a dos empleados nuevos a tiempo parcial | La tienda no puede contratar a dos empleados nuevos a tiempo parcial | La tienda pudo contratar a dos empleados nuevos a tiempo parcial | La tienda no pudo contratar a dos empleados nuevos a tiempo parcial
+pas: Dos empleados nuevos son contratados a tiempo parcial por la tienda | Dos empleados nuevos no son contratados a tiempo parcial por la tienda | Dos empleados nuevos fueron contratados a tiempo parcial por la tienda | Dos empleados nuevos no fueron contratados a tiempo parcial por la tienda
+cau: Hago que la tienda contrate a dos empleados nuevos a tiempo parcial | No hago que la tienda contrate a dos empleados nuevos a tiempo parcial | Hice que la tienda contratara a dos empleados nuevos a tiempo parcial | No hice que la tienda contratara a dos empleados nuevos a tiempo parcial | Voy a hacer que la tienda contrate a dos empleados nuevos a tiempo parcial | ¡Haz que la tienda contrate a dos empleados nuevos a tiempo parcial! | ¡No hagas que la tienda contrate a dos empleados nuevos a tiempo parcial!
+cp: La tienda se ve obligada a contratar a dos empleados nuevos a tiempo parcial | La tienda no se ve obligada a contratar a dos empleados nuevos a tiempo parcial | La tienda se vio obligada a contratar a dos empleados nuevos a tiempo parcial | La tienda no se vio obligada a contratar a dos empleados nuevos a tiempo parcial
+tai: La tienda quiere contratar a dos empleados nuevos a tiempo parcial | La tienda no quiere contratar a dos empleados nuevos a tiempo parcial | La tienda quería contratar a dos empleados nuevos a tiempo parcial | La tienda no quería contratar a dos empleados nuevos a tiempo parcial
+
+== 汚す|よごす
+src: 弟に新しい服を
+plain: Mancho la ropa nueva de mi hermano pequeño | No mancho la ropa nueva de mi hermano pequeño | Manché la ropa nueva de mi hermano pequeño | No manché la ropa nueva de mi hermano pequeño | Voy a manchar la ropa nueva de mi hermano pequeño | ¡Mancha la ropa nueva de tu hermano pequeño! | ¡No manches la ropa nueva de tu hermano pequeño!
+pot: Puedo manchar la ropa nueva de mi hermano pequeño | No puedo manchar la ropa nueva de mi hermano pequeño | Pude manchar la ropa nueva de mi hermano pequeño | No pude manchar la ropa nueva de mi hermano pequeño
+pas: Mi hermano pequeño me mancha la ropa nueva | Mi hermano pequeño no me mancha la ropa nueva | Mi hermano pequeño me manchó la ropa nueva | Mi hermano pequeño no me manchó la ropa nueva
+cau: Hago que mi hermano pequeño manche la ropa nueva | No hago que mi hermano pequeño manche la ropa nueva | Hice que mi hermano pequeño manchara la ropa nueva | No hice que mi hermano pequeño manchara la ropa nueva | Voy a hacer que mi hermano pequeño manche la ropa nueva | ¡Haz que mi hermano pequeño manche la ropa nueva! | ¡No hagas que mi hermano pequeño manche la ropa nueva!
+cp: Mi hermano pequeño me obliga a manchar la ropa nueva | Mi hermano pequeño no me obliga a manchar la ropa nueva | Mi hermano pequeño me obligó a manchar la ropa nueva | Mi hermano pequeño no me obligó a manchar la ropa nueva
+tai: Quiero manchar la ropa nueva de mi hermano pequeño | No quiero manchar la ropa nueva de mi hermano pequeño | Quería manchar la ropa nueva de mi hermano pequeño | No quería manchar la ropa nueva de mi hermano pequeño

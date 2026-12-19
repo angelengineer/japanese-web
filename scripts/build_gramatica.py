@@ -5,7 +5,7 @@
     python3 scripts/build_gramatica.py --list   # title and JLPT level of every ficha
     python3 scripts/build_gramatica.py --grep といっても 確かに   # which fichas mention it
 
-The study order lives in gramatica/bloques.json: eleven blocks, each with its
+The study order lives in gramatica/bloques.json: thematic blocks, each with its
 fichas in the order they are meant to be studied. Every gramatica/NN-*.html must
 appear there exactly once; the build fails otherwise.
 
@@ -25,7 +25,6 @@ import html
 import json
 import re
 import sys
-import unicodedata
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
@@ -36,14 +35,15 @@ INDEX = DIR / "index.html"
 
 FONTS = ("https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700"
          "&family=Noto+Serif+JP:wght@500;700&display=swap")
-CSS = ["tokens.css", "style.css", "ficha.css"]
+ASSETS = ["css/tokens.css", "css/style.css", "css/ficha.css", "css/library.css",
+          "js/site.js", "js/grammar.js", "css/fuji.svg", "css/mark.svg"]
 
 
-def css_version():
+def asset_version():
     """Cache-busting stamp: GitHub Pages lets browsers keep CSS for 10 minutes."""
     h = hashlib.sha1()
-    for name in CSS:
-        h.update((ROOT / "css" / name).read_bytes())
+    for name in ASSETS:
+        h.update((ROOT / name).read_bytes())
     return h.hexdigest()[:10]
 
 
@@ -130,9 +130,13 @@ def build_ficha(f, block, prev, nxt, v):
             f'<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>\n'
             f'<link href="{FONTS}" rel="stylesheet">\n'
             f'<link rel="stylesheet" href="../css/tokens.css?v={v}">\n'
-            f'<link rel="stylesheet" href="../css/ficha.css?v={v}">\n')
-    top = (f'<nav class="gnav"><a href="./#{block["id"]}">&larr; Gram&aacute;tica</a>'
-           f'<span>{block["id"]} &middot; {esc(block["title"])}</span></nav>')
+            f'<link rel="stylesheet" href="../css/ficha.css?v={v}">\n'
+            f'<link rel="icon" href="../css/mark.svg">\n'
+            f'<script src="../js/site.js?v={v}"></script>\n'
+            f'<script defer src="../js/grammar.js?v={v}"></script>\n')
+    top = (f'<nav class="gnav" id="top"><a href="index.html#{block["id"]}">&larr; Gram&aacute;tica</a>'
+           f'<span>{block["id"]} &middot; {esc(block["title"])}</span>'
+           f'<button hidden class="save" data-sheet="{f["name"]}"></button></nav>')
     links = []
     if prev:
         links.append(f'<a class="prev" href="{prev["name"]}"><small>&larr; Anterior</small>'
@@ -140,49 +144,55 @@ def build_ficha(f, block, prev, nxt, v):
     if nxt:
         links.append(f'<a class="next" href="{nxt["name"]}"><small>Siguiente &rarr;</small>'
                      f'<span class="jp">{jp(nxt["title"])}</span></a>')
-    bottom = f'<nav class="gpn">{"".join(links)}</nav>'
+    bottom = (f'<nav class="gpn">{"".join(links)}</nav>'
+              '<a class="to-top" href="#top">Volver arriba &uarr;</a>')
     src = region(src, "gen-head", head, r"<style>|</head>")
     src = region(src, "gen-top", top, r"<body[^>]*>", before=False)
     src = region(src, "gen-bottom", bottom, r"<footer>")
     return write(path, src)
 
 
-def fold(s):
-    """Lowercase without Latin accents, for the search box. Must match fold() in TEMPLATE.
+def level_range(label):
+    """Include N4 in sheets marked N5 – N3."""
+    numbers = [int(x) for x in re.findall(r"N(\d)", label)]
+    return [f"N{i}" for i in range(max(numbers), min(numbers) - 1, -1)]
 
-    Only U+0300-036F is stripped: kana dakuten also decompose to combining
-    marks under NFD, and dropping them would turn が into か.
-    """
-    s = unicodedata.normalize("NFD", s.lower())
-    return unicodedata.normalize("NFC", re.sub("[\u0300-\u036f]", "", s))
+
+def keywords(name):
+    """Include patterns inside grouped sheets (e.g. 〜だらけ in 62)."""
+    src = (DIR / name).read_text()
+    matches = re.findall(r'<(?:span class="(?:hi|term jp|gloss)"|h2)>(.*?)</(?:span|h2)>', src, re.S)
+    terms = [text(r"(.*)", m).strip("〜") for m in matches]
+    return " ".join(dict.fromkeys(t for t in terms if 2 <= len(t) <= 50))
 
 
 def build_index(blocks, fichas, v):
-    levels = sorted({lv for f in fichas.values() for lv in re.findall(r"N\d", f["level"])}, reverse=True)
-    chips = "".join(f'<a href="#{b["id"]}">{b["emoji"]} {b["id"]}</a>' for b in blocks)
-    sections = []
+    levels = sorted({lv for f in fichas.values() for lv in level_range(f["level"])}, reverse=True)
+    filters = "".join(f'<button data-level="{lv}" aria-pressed="false">{lv}</button>' for lv in levels)
+    topics, sections = [], []
     for b in blocks:
+        bid = b["id"]
+        topics.append(f'<a href="#{bid}"><b>{bid}</b>{jp(b["title"])}<small>{len(b["fichas"])}</small></a>')
         items = []
         for n in b["fichas"]:
             f = fichas[n]
-            q = fold(" ".join([n, f["title"], f["title_rt"], f["sub"], f["rom"], f["cat"]]))
+            q = " ".join([n[:-5].replace("-", " "), f["title_rt"], f["rom"], f["cat"],
+                          b["title"], keywords(n)])
             items.append(
-                f'<li data-q="{jp(q)}"><a href="{n}">'
-                f'<span class="num">{n[:2]}</span>'
-                f'<span class="body"><span class="t jp">{jp(f["title"])}</span>'
-                f'<span class="s">{jp(f["sub"])}</span></span>'
-                f'<span class="lv">{jp(f["level"])}</span></a></li>')
-        warn = f'<p class="warn">⚠️ {b["warning"]}</p>' if b.get("warning") else ""
+                f'<li data-q="{jp(q)}" data-levels="{" ".join(level_range(f["level"]))}">'
+                f'<a href="{n}"><span class="num">{n[:2]}</span>'
+                f'<span><strong lang="ja">{jp(f["title"])}</strong>'
+                f'<span class="sub">{jp(f["sub"])}</span></span>'
+                f'<span class="lv">{jp(f["level"])}</span></a>'
+                f'<button hidden class="save" data-sheet="{n}"></button></li>')
+        warn = f'<p>{b["warning"]}</p>' if b.get("warning") else ""
         sections.append(
-            f'<section class="block" id="{b["id"]}">\n'
-            f'<h2><span class="emo">{b["emoji"]}</span> {b["id"]} &middot; {jp(b["title"])}'
-            f' <span class="desc">{jp(b["desc"])}</span></h2>\n'
-            f'<p class="intro">{b["intro"]}</p>\n{warn}\n'
-            f'<ol class="list">\n' + "\n".join(items) + "\n</ol>\n</section>")
-    page = TEMPLATE.format(
-        fonts=FONTS, v=v,
-        count=len(fichas), nblocks=len(blocks), levels=" → ".join(levels),
-        chips=chips, sections="\n\n".join(sections))
+            f'<section class="block" id="{bid}">\n'
+            f'<h2><b>{bid}</b> {jp(b["title"])}</h2>\n'
+            f'<details><summary>{jp(b["desc"])}</summary><p>{b["intro"]}</p>{warn}</details>\n'
+            f'<ol>\n' + "\n".join(items) + "\n</ol>\n</section>")
+    page = TEMPLATE.format(fonts=FONTS, v=v, count=len(fichas), nblocks=len(blocks),
+                           filters=filters, topics="\n".join(topics), sections="\n\n".join(sections))
     return write(INDEX, page)
 
 
@@ -191,92 +201,54 @@ TEMPLATE = """<!doctype html>
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>文法 · Gramática japonesa</title>
-<meta name="description" content="Fichas de gramática japonesa en español, de N5 a N3, en orden de estudio.">
+<title>Gramática japonesa · Nihongo</title>
+<meta name="description" content="Fichas de gramática japonesa en español de N5 a N3 y una selección de N2. Busca por tema, forma o nivel.">
 <!-- GENERATED by scripts/build_gramatica.py from bloques.json; do not edit. -->
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="{fonts}" rel="stylesheet">
+<link rel="icon" href="../css/mark.svg">
 <link rel="stylesheet" href="../css/tokens.css?v={v}">
 <link rel="stylesheet" href="../css/style.css?v={v}">
-<style>
-.wrap{{max-width:680px;margin:0 auto;padding:0 16px;}}
-.wrap>header{{padding:20px 0 14px;}}
-h1{{font-size:1.15rem;font-weight:600;margin:0;}}
-h1 .jp{{color:var(--accent);font-family:var(--jp-serif);margin-right:.25em;}}
-.lede{{margin:6px 0 0;color:var(--muted);}}
-.lede b{{color:var(--text);}}
-.tools{{position:sticky;top:0;z-index:1;background:var(--bg);padding:8px 0 10px;}}
-#q{{width:100%;font:inherit;font-size:16px;padding:10px 14px;border:2px solid var(--border);border-radius:12px;
-background:var(--surface);color:var(--text);outline:none;}}
-#q:focus{{border-color:var(--accent);}}
-.chips{{display:flex;gap:6px;flex-wrap:wrap;margin-top:10px;}}
-.chips a{{font-size:.88rem;text-decoration:none;color:var(--muted);border:1px solid var(--border);
-background:var(--surface);border-radius:999px;padding:4px 11px;}}
-.chips a:hover{{border-color:var(--accent);color:var(--text);background:var(--accent-soft);}}
-.block{{margin-top:16px;scroll-margin-top:120px;background:var(--surface);border:1px solid var(--border);
-border-radius:14px;box-shadow:var(--shadow);padding:16px 20px 8px;}}
-h2{{font-size:1.1rem;margin:0;}}
-h2 .desc{{display:block;font-weight:400;font-size:.88rem;color:var(--muted);margin-top:2px;}}
-.intro{{margin:10px 0 0;font-size:.95rem;line-height:1.6;}}
-.intro b{{color:var(--accent);}}
-.warn{{margin:10px 0 0;font-size:.92rem;line-height:1.6;background:var(--bad-soft);border-left:4px solid var(--bad);
-border-radius:10px;padding:9px 12px;}}
-.warn b{{color:var(--bad);}}
-.list{{list-style:none;margin:8px 0 0;padding:0;}}
-.list a{{display:flex;gap:12px;align-items:baseline;padding:11px 6px;border-top:1px solid var(--line);
-text-decoration:none;color:inherit;border-radius:8px;}}
-.list a:hover{{background:var(--accent-soft);}}
-.num{{font-size:.78rem;color:var(--muted);flex:0 0 20px;font-variant-numeric:tabular-nums;}}
-.body{{flex:1;min-width:0;}}
-.t{{display:block;font-size:1.05rem;font-weight:700;color:var(--accent);}}
-.s{{display:block;font-size:.92rem;color:var(--text);margin-top:1px;}}
-.lv{{flex:0 0 auto;font-size:.75rem;font-weight:600;color:var(--chip-pol-t);background:var(--chip-pol);
-border-radius:8px;padding:2px 8px;white-space:nowrap;}}
-#none{{margin-top:24px;color:var(--muted);text-align:center;}}
-</style>
+<link rel="stylesheet" href="../css/library.css?v={v}">
+<script src="../js/site.js?v={v}"></script>
+<script defer src="../js/grammar.js?v={v}"></script>
 </head>
 <body>
-<nav class="switch" aria-label="Sección">
-<a href="../"><span lang="ja">動詞</span> Verbos</a>
-<a href="../adjetivos.html"><span lang="ja">形容詞</span> Adjetivos</a>
-<a href="./" aria-current="page"><span lang="ja">文法</span> Gramática</a>
-</nav>
-<div class="wrap">
-<header>
-<h1><span class="jp">文法</span> Gramática</h1>
-<p class="lede"><b>{count} fichas · {nblocks} bloques · {levels}</b> — en orden de estudio. Cada ficha trae el matiz que la separa de sus vecinas, la formación, ejemplos con furigana y los errores más comunes.</p>
+<div class="mast"><div>
+    <a class="brand" href="../index.html"><img src="../css/mark.svg" width="36" height="36" alt="">Nihongo</a>
+    <nav class="switch" aria-label="Sección"><a href="../index.html">Verbos</a><a href="../adjetivos.html">Adjetivos</a><a href="../gramatica/index.html" aria-current="page">Gramática</a></nav>
+    <button type="button" id="theme" aria-label="Cambiar tema"><svg aria-hidden="true" viewBox="0 0 24 24">
+      <path class="moon" d="M21 13A9 9 0 1 1 11 3a7 7 0 0 0 10 10Z"/>
+      <path class="sun" d="M17 12a5 5 0 1 1-10 0 5 5 0 1 1 10 0ZM12 1v2m0 18v2M1 12h2m18 0h2M4 4l1.5 1.5m13 13L20 20M4 20l1.5-1.5m13-13L20 4"/>
+    </svg></button>
+  </div></div>
+<header class="hero">
+  <div><h1>Gramática <span lang="ja">文法</span></h1>
+  <p>{count} fichas en {nblocks} bloques de estudio.</p></div>
 </header>
-<div class="tools">
-<input id="q" type="search" placeholder="Buscar: わけ, condicional, keigo…" aria-label="Buscar ficha" autocomplete="off">
-<nav class="chips">{chips}</nav>
-</div>
-
-{sections}
-
-<p id="none" hidden>Ninguna ficha coincide.</p>
-</div>
-<footer>Biblioteca de gramática japonesa</footer>
-<script>
-// Filter fichas by title, reading, romaji, description or category, ignoring accents.
-const fold = s => s.toLowerCase().normalize("NFD").replace(/[\\u0300-\\u036f]/g, "").normalize("NFC");
-const q = document.getElementById("q");
-q.addEventListener("input", () => {{
-  const words = fold(q.value).split(/\\s+/).filter(Boolean);
-  let shown = 0;
-  for (const sec of document.querySelectorAll(".block")) {{
-    let n = 0;
-    for (const li of sec.querySelectorAll("li")) {{
-      const hit = words.every(w => li.dataset.q.includes(w));
-      li.hidden = !hit;
-      n += hit;
-    }}
-    sec.hidden = !n;
-    shown += n;
-  }}
-  document.getElementById("none").hidden = shown > 0;
-}});
-</script>
+<main class="library">
+  <aside>
+    <a hidden id="resume"></a>
+    <details open id="topics">
+      <summary>Temas</summary>
+      <nav aria-label="Bloques de estudio">{topics}</nav>
+    </details>
+  </aside>
+  <div>
+    <div class="tools" hidden>
+      <input id="q" type="search" placeholder="Busca en español, japonés o romaji" aria-label="Buscar ficha" autocomplete="off">
+      <div class="filters" role="group" aria-label="Nivel JLPT">
+        <button data-level="" aria-pressed="true">Todos</button>{filters}
+        <button id="saved" aria-pressed="false">Guardadas</button>
+      </div>
+      <div class="summary"><span id="count" role="status"></span><button hidden id="clear">Quitar filtros</button></div>
+    </div>
+    <p id="none" hidden></p>
+    {sections}
+  </div>
+</main>
+<footer><a href="#top">Volver arriba ↑</a></footer>
 </body>
 </html>
 """
@@ -321,7 +293,7 @@ def main():
                 print(f"{b['id']}  {n:30} {f['level']:9} {f['title']}  — {f['sub']}")
         return
 
-    v = css_version()
+    v = asset_version()
     order = [(b, fichas[n]) for b in blocks for n in b["fichas"]]
     changed = 0
     for i, (b, f) in enumerate(order):

@@ -4,8 +4,8 @@
   "emoji": "🧱",
   "title": "Cimientos",
   "desc": "kana, partículas, demostrativos, existencia, adjetivos",
-  "intro": "Lo que sostiene todo lo demás. Si algo de aquí cojea, lo notarás en los diez bloques siguientes.",
-  "warning": "Lo que más se atasca: <b>は frente a が</b>. La regla práctica — lo que va antes de は no es la respuesta; lo que va antes de が sí lo es.",
+  "intro": "Empieza por los dos silabarios. Después, practica cómo señalar cosas, decir dónde están y describirlas.",
+  "warning": "En una pregunta con «¿quién?», fíjate en la respuesta. En <b>私が行きます</b>, が identifica a la persona que va. Con <b>私は</b>, el hablante se presenta como tema.",
   "fichas": [
    "01-kana.html",
    "02-particulas.html",
@@ -18,7 +18,7 @@
   "id": "B",
   "emoji": "⚙️",
   "title": "Conjugación",
-  "desc": "la tabla maestra y las once formas que salen de ella",
+  "desc": "grupos verbales, forma て, potencial, pasiva y causativa",
   "intro": "El bloque más denso y el más rentable. La <b>て形</b> es la pieza clave: sobre ella se monta media gramática posterior.",
   "warning": "Cuidado con los verbos que <b>parecen ichidan y son godan</b>: 帰る・入る・走る・切る・知る. Están en la tabla maestra.",
   "fichas": [
@@ -39,7 +39,7 @@
   "id": "C",
   "emoji": "🗓️",
   "title": "Vocabulario práctico",
-  "desc": "números, hora, calendario, familia, adverbios",
+  "desc": "números, hora, calendario, familia, adverbios y onomatopeyas",
   "intro": "Lo que hace falta a diario y casi nunca se estudia en serio. Los contadores y las lecturas irregulares de las fechas son de lo que más se falla.",
   "fichas": [
    "17-numeros.html",
@@ -64,9 +64,9 @@
   "id": "E",
   "emoji": "⏳",
   "title": "Unir frases · tiempo",
-  "desc": "cuando, mientras, antes, después",
+  "desc": "cuándo, mientras, antes, después y cambios simultáneos",
   "intro": "Aquí el tiempo del verbo casi nunca es el que esperas: lo que marca no es cuándo pasó, sino cómo se relaciona con la otra acción.",
-  "warning": "<b>前に</b> va siempre en diccionario y <b>後で</b> siempre en pasado, aunque toda la frase esté en pasado. Es simétrico y por eso se confunde.",
+  "warning": "Ante <b>前に</b> usa la forma de diccionario. Ante <b>後で</b> usa la forma た. El tiempo de la oración principal puede cambiar en ambos casos.",
   "fichas": [
    "24-toki.html",
    "25-nagara-aida.html",
@@ -103,7 +103,7 @@
   "title": "Matices y modalidad",
   "desc": "posibilidad, certeza, apariencia, reproche",
   "intro": "Cuánto te la juegas al afirmar, y de dónde sacas la información.",
-  "warning": "Las <b>dos そうだ</b> se distinguen solo por el enganche: 降りそう (raíz de ます) es lo que ves venir; 降るそう (forma simple) es lo que te han contado.",
+  "warning": "Compara <b>降りそうだ</b> («parece que va a llover», por lo que ves) con <b>降るそうだ</b> («dicen que va a llover», por lo que has oído).",
   "fichas": [
    "37-posibilidad-certeza.html",
    "67-towa-kagiranai.html",
@@ -133,7 +133,7 @@
   "emoji": "🤝",
   "title": "Voluntad, trato y relación",
   "desc": "deseos, obligación, dar y recibir, keigo",
-  "intro": "El bloque más largo, y el que más tiene que ver con <b>cómo tratas a la otra persona</b>. Termina en keigo, que es donde todo esto se pone serio.",
+  "intro": "Practica cómo pedir favores, hacer planes y expresar obligación. Termina con el keigo para adaptar el registro a la persona con la que hablas.",
   "warning": "En keigo, el error grave es <b>elevarse a uno mismo</b>. 尊敬語 sube al otro; 謙譲語 te baja a ti. Nunca al revés.",
   "fichas": [
    "47-deseos-invitaciones.html",
@@ -152,7 +152,7 @@
   "id": "J",
   "emoji": "⚖️",
   "title": "Cantidad y comparación",
-  "desc": "comparar, cantidad, énfasis",
+  "desc": "comparación, restricciones, énfasis, tema y dependencia",
   "intro": "Cuánto hay y con qué actitud lo cuentas. Aquí está la distinción de <b>らしい</b> entre semejanza y rumor.",
   "fichas": [
    "57-comparacion.html",
@@ -165,9 +165,9 @@
  {
   "id": "K",
   "emoji": "🎌",
-  "title": "Remate",
-  "desc": "catorce puntos sueltos que cierran el N3",
-  "intro": "Estructuras que no encajan en ningún bloque anterior pero completan el nivel.",
+  "title": "Repaso de N3",
+  "desc": "14 expresiones, entre ellas だらけ, ふりをする y っけ",
+  "intro": "Repasa una expresión cada vez. Lee su ejemplo y prueba a cambiar el sujeto o el verbo.",
   "fichas": [
    "62-remate-n3.html"
   ]

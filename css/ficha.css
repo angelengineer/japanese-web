@@ -102,11 +102,13 @@ td.jp2 { font-family: var(--jp); font-size: 16.5px; line-height: 2; }
 td.jp2 em { font-family: var(--ui); font-style: italic; font-size: 13.5px; color: var(--muted); }
 .hi { color: var(--accent); font-weight: 700; }
 .rd { color: var(--bad); font-weight: 700; }
-@media (max-width: 560px) {
-  thead { display: none; }
-  tr { display: block; padding: 8px 0; border-bottom: 1px solid var(--line); }
-  td { display: block; border: none; padding: 1px 0; width: auto; }
-  td.ctx { font-size: 12px; letter-spacing: .05em; text-transform: uppercase; }
+.table-scroll { overflow-x: auto; }
+@media (max-width: 640px) {
+  table { display: block; overflow-x: auto; }
+  .table-scroll table { display: table; min-width: 450px; }
+  th, td { min-width: 105px; }
+  .table-scroll :is(th,td):first-child { position: sticky; left: 0; background: var(--surface); }
+  .table-scroll td.ctx { width: 104px; font-size: 13px; }
 }
 
 /* examples */
@@ -136,3 +138,18 @@ td.jp2 em { font-family: var(--ui); font-style: italic; font-size: 13.5px; color
 .err .why { font-size: 14.5px; color: var(--muted); margin-top: 3px; }
 
 footer { margin-top: 28px; padding-top: 12px; border-top: 1px solid var(--border); font-size: 12.5px; color: var(--muted); text-align: center; }
+
+.gnav .save { display: inline-flex; gap: 6px; align-items: center; border: 1px solid var(--border);
+  font: inherit; padding: 7px 10px; color: var(--accent); border-radius: 8px; background: var(--surface); cursor: pointer; }
+.gnav .save[hidden] { display: none; }
+.save svg { width: 17px; height: 17px; fill: none; stroke: currentColor; stroke-width: 1.7; }
+.save[aria-pressed=true] svg { fill: currentColor; }
+.gnav span { flex: 1; }
+body > select { font: inherit; font-size: .9rem; max-width: 100%; padding: 7px; background: var(--tint);
+  border: 1px solid var(--border); border-radius: 8px; color: var(--text); }
+.to-top { display: block; text-align: center; margin-top: 18px; font-size: .9rem; color: var(--accent); }
+h2, .term { scroll-margin-top: 22px; }
+@media (max-width: 550px) {
+  .gnav span { order: 1; flex-basis: 100%; }
+  .gnav { gap: 6px; }
+}

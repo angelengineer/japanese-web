@@ -1,9 +1,19 @@
-# 活用 · Conjugación
+# Nihongo · Práctica y gramática japonesa
 
 Japanese verb and adjective conjugation drills up to JLPT N3, plus grammar fichas, with a
 Spanish interface and Spanish meanings. Static site, no build step, deployable to GitHub Pages as is.
-Three sections share one tab bar: **動詞 Verbos** (`index.html`), **形容詞 Adjetivos**
-(`adjetivos.html`, see below) and **文法 Gramática** (`gramatica/`).
+The three main pages are **Verbos** (`index.html`), **Adjetivos** (`adjetivos.html`) and
+**Gramática** (`gramatica/`). The interface follows the system colour scheme until the
+reader picks light or dark mode.
+
+## Practice
+
+**Esenciales** selects the plain base with present, past and て. Each drill also has two
+topic presets. **Personalizar práctica** edits individual filters, while **Mi selección**
+restores the last valid custom pool after trying a preset. Display preferences and
+history are independent of presets. Feedback links to the relevant tables in the guide.
+The statistics panel shows the current session, the best streak and a breakdown across
+sessions on this browser.
 
 Each question takes a random verb and a random form:
 
@@ -23,9 +33,11 @@ The auxiliaries, keigo and expressions are the verb patterns of the Notion *Verb
 it fits (〜てある transitive only; 〜てみる, 〜てあげる and keigo only volitional verbs, listed in
 `VOL_INTR` for intransitives).
 Type in romaji (converted live by WanaKana) or with a Japanese IME; kana and kanji
-answers are both accepted. Missed questions come back four turns later.
-After each answer the verb's Notion example sentence is shown rewritten in the
-asked form, with a Spanish translation, next to the original.
+answers are both accepted. Missed questions come back four turns later if their filters are still active.
+If the original example ends in a recognised form, the app shows a mechanical
+transformation next to the original, with a Spanish translation where available.
+The original sentence is the usage example. Transformations can change its meaning
+or produce unnatural sentences.
 Settings and per-form accuracy are kept in `localStorage`.
 
 ## Layout
@@ -35,6 +47,10 @@ index.html               verb drill page
 adjetivos.html           adjective drill page
 css/tokens.css           colour and font tokens for every page (light + dark)
 css/ficha.css            shared styles of the grammar fichas
+css/library.css          grammar catalogue and topic navigation
+css/style.css            practice, guides and shared navigation
+js/site.js               theme selection
+js/grammar.js            filters, bookmarks, last lesson and section navigation
 js/conjugate.js          verb conjugation engine (pure, also require()-able from Node)
 js/adjconj.js            adjective engine (reuses conjugate.js for 〜すぎる / 〜くなる)
 js/app.js                quiz UI shared by both drills
@@ -103,7 +119,11 @@ duplicate senses, and overrides 14 rows whose Notion `Grupo` is wrong
 
 ## Grammar fichas (`gramatica/`)
 
-63 hand-written grammar sheets in Spanish (N5 → N3), served at `gramatica/`.
+The Spanish grammar library covers N5 through N3, with a separate N2 block.
+Search combines words across titles, readings, romaji, categories, headings and
+highlighted patterns. Level ranges include intermediate levels. On HTTP(S), the
+query and filters are part of the URL. Bookmarks and the last opened lesson are
+kept in localStorage using the filename as the identifier.
 Each `NN-slug.html` holds its content plus, at most, a `<style>` with its own figure rules;
 the shared look comes from `css/tokens.css` (site palette, light and dark) and `css/ficha.css`.
 Colours in a ficha's own rules must be tokens (`var(--accent)`, `var(--surface)`…), never hex,
@@ -123,9 +143,26 @@ The tutoring workflow that writes the fichas is in `../fichas/AGENTS.md`.
 ## Deploying
 
 GitHub Pages lets browsers cache assets for 10 minutes, so after changing
-anything under `js/`, `css/` or `data/` run `scripts/bump_version.sh` before
-committing; it stamps a fresh `?v=` on every asset link.
+anything under `js/`, `css/` or `data/`, run `scripts/bump_version.sh` to update the
+drill and guide asset URLs. Run `python3 scripts/build_gramatica.py` for changes to
+the grammar pages or their shared CSS, JS and illustrations. This also updates
+the asset hash in each generated page.
 
 ## Run locally
 
 Open `index.html` directly, or `python3 -m http.server` and visit http://localhost:8000.
+
+## Optional browser check
+
+With Google Chrome installed and the local server running, use a temporary
+directory for Playwright. The deployed site needs no npm packages.
+
+```bash
+tools_dir=$(mktemp -d)
+npm install --prefix "$tools_dir" playwright-core
+NODE_PATH="$tools_dir/node_modules" node tests/test_ui.js http://127.0.0.1:8000/
+```
+
+This checks both drills in a fresh browser context, including mode switching,
+custom filters, excluded retries, romaji entry, rule links, grammar search,
+bookmarks and the last lesson.
