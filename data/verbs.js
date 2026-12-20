@@ -226,6 +226,7 @@ window.VERBS = [
 {"k": "差し上げる", "r": "さしあげる", "g": "2", "t": "tr", "es": "Dar (a un superior)", "ej": "先生(せんせい)にお土産(みやげ)を差(さ)し上(あ)げます — Le doy un regalo al profesor (humilde)"},
 {"k": "刺す", "r": "さす", "g": "1", "t": "tr", "es": "Picar, clavar, inyectar", "ej": "蚊(か)が腕(うで)を刺(さ)します — Un mosquito me pica el brazo"},
 {"k": "差す", "r": "さす", "g": "1", "t": "tr", "es": "sostener (un paraguas)", "ej": "傘(かさ)を差(さ)します — Abro el paraguas"},
+{"k": "授ける", "r": "さずける", "g": "2", "t": "tr", "es": "Otorgar, conferir (un título, un premio o un don)", "ej": "大学(だいがく)は研究者(けんきゅうしゃ)に名誉博士号(めいよはくしごう)を授(さず)けました。 — La universidad concedió un doctorado honoris causa a la investigadora."},
 {"k": "誘う", "r": "さそう", "g": "1", "t": "tr", "es": "Invitar / seducir", "ej": "友達(ともだち)を映画(えいが)に誘(さそ)います — Invito a mi amigo al cine"},
 {"k": "定める", "r": "さだめる", "g": "2", "t": "tr", "es": "Establecer (leyes, normas)", "ej": "国(くに)が新(あたら)しいルールを定(さだ)めました — El Estado ha establecido una nueva norma"},
 {"k": "冷める", "r": "さめる", "g": "2", "t": "intr", "es": "enfriarse; perder el interés", "ej": "スープが冷(さ)めます — La sopa se enfría"},
