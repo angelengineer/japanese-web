@@ -189,6 +189,7 @@ window.ADJECTIVES = [
 {"k": "酷い", "r": "ひどい", "t": "i", "es": "Cruel / horrible", "ej": "今日(きょう)は酷(ひど)い雨(あめ)です — Hoy llueve horriblemente"},
 {"k": "暇な", "r": "ひまな", "t": "na", "es": "Libre, tener tiempo", "ej": "日曜日(にちようび)は暇(ひま)です — El domingo estoy libre"},
 {"k": "広い", "r": "ひろい", "t": "i", "es": "Espacioso / amplio", "ej": "この公園(こうえん)は広(ひろ)いです — Este parque es amplio"},
+{"k": "不安な", "r": "ふあんな", "t": "na", "es": "Inquieto, preocupado; inquietud", "ej": "初(はじ)めての面接(めんせつ)なので少(すこ)し不安(ふあん)です — Como es mi primera entrevista, estoy algo inquieto"},
 {"k": "複雑な", "r": "ふくざつな", "t": "na", "es": "complejo, complicado", "ej": "この問題(もんだい)は複雑(ふくざつ)です — Este problema es complicado"},
 {"k": "不思議な", "r": "ふしぎな", "t": "na", "es": "Misterioso, extraño, curioso", "ej": "不思議(ふしぎ)な夢(ゆめ)を見(み)ました — Tuve un sueño extraño"},
 {"k": "太い", "r": "ふとい", "t": "i", "es": "grueso, grande, gordo", "ej": "この木(き)は太(ふと)いです — Este árbol es grueso"},
