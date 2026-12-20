@@ -79,6 +79,7 @@ window.VERBS = [
 {"k": "おいでになる", "r": "おいでになる", "g": "1", "t": "intr", "es": "venir, ir, estar [respeto]", "ej": "部長(ぶちょう)、高橋様(たかはしさま)がおいでになりました — Jefe, ha llegado el Sr. Takahashi"},
 {"k": "お祝いする", "r": "おいわいする", "g": "3", "t": "tr", "es": "Celebrar / felicitar", "ej": "友達(ともだち)の合格(ごうかく)をお祝(いわ)いします — Celebro el aprobado de mi amigo"},
 {"k": "応援する", "r": "おうえんする", "g": "3", "t": "tr", "es": "Apoyar", "ej": "チームを応援(おうえん)します — Animo al equipo"},
+{"k": "応じる", "r": "おうじる", "g": "2", "t": "intr", "es": "Responder a, acceder a una petición, ajustarse a", "ej": "担当者(たんとうしゃ)は取材(しゅざい)の依頼(いらい)に応(おう)じました — La persona responsable accedió a la petición de la prensa"},
 {"k": "起きる", "r": "おきる", "g": "2", "t": "intr", "es": "Despertarse", "ej": "毎朝(まいあさ)六時(ろくじ)に起(お)きます — Me despierto a las seis cada mañana"},
 {"k": "置く", "r": "おく", "g": "1", "t": "tr", "es": "Poner, colocar", "ej": "テーブルにコップを置(お)きます — Pongo el vaso en la mesa"},
 {"k": "送る", "r": "おくる", "g": "1", "t": "tr", "es": "Llevar (a alguien en coche)", "ej": "友達(ともだち)を駅(えき)まで送(おく)ります — Llevo a mi amigo hasta la estación"},
