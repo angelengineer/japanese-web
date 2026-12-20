@@ -557,6 +557,7 @@ window.VERBS = [
 {"k": "優勝する", "r": "ゆうしょうする", "g": "3", "t": "intr", "es": "Quedar campeón / ganar el torneo", "ej": "大会(たいかい)で優勝(ゆうしょう)します — Quedo campeón del torneo"},
 {"k": "茹でる", "r": "ゆでる", "g": "2", "t": "tr", "es": "Cocer (comida)", "ej": "卵(たまご)を茹(ゆ)でます — Cuezo un huevo"},
 {"k": "輸入する", "r": "ゆにゅうする", "g": "3", "t": "tr", "es": "Importar", "ej": "コーヒーを輸入(ゆにゅう)します — Importamos café"},
+{"k": "酔う", "r": "よう", "g": "1", "t": "intr", "es": "Emborracharse, marearse (en un vehículo)", "ej": "ワインを飲(の)むと、すぐ酔(よ)ってしまいます。 — Cuando tomo vino, enseguida me emborracho."},
 {"k": "用意する", "r": "よういする", "g": "3", "t": "tr", "es": "Preparar", "ej": "会議(かいぎ)の資料(しりょう)を用意(ようい)します — Preparo los documentos de la reunión"},
 {"k": "横になる", "r": "よこになる", "g": "1", "t": "intr", "es": "tumbarse, acostarse", "ej": "ソファーで横(よこ)になります — Me tumbo en el sofá"},
 {"k": "汚す", "r": "よごす", "g": "1", "t": "tr", "es": "Ensuciar, manchar", "ej": "弟(おとうと)に新(あたら)しい服(ふく)を汚(よご)されました — Mi hermano me manchó la ropa nueva"},
